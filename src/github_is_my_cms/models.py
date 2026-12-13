@@ -38,6 +38,7 @@ class ProjectVisibility(str, Enum):
 
 class Skill(BaseModel):
     name: str
+    full_name: Optional[str] = None
     level: Optional[str] = None  # e.g. "Expert", "Very Good"
     icon: Optional[str] = None  # e.g. "🌐", "🐍"
 
@@ -51,7 +52,7 @@ class Skill(BaseModel):
         parts = []
         if self.icon:
             parts.append(self.icon)
-        parts.append(self.name)
+        parts.append(self.full_name or self.name)
         if self.level:
             parts.append(f"- {self.level}")
         return " ".join(parts)
@@ -110,6 +111,7 @@ class SocialProfile(BaseModel):
 class IdentityContent(BaseModel):
     skills_intro: Optional[str] = None
     projects_intro: Optional[str] = None
+    internal_search_intro: str = ""
     job_hunting_intro: Optional[str] = None
 
 
@@ -265,7 +267,7 @@ class PyPIPackage(BaseModel):
     github_repo: Optional[str] = Field(None, description="owner/repo format")
     version: Optional[str] = None
     summary: Optional[str] = None
-    downloads_monthly: Optional[int] = 0
+    downloads_monthly: None = None
     docs_url: Optional[HttpUrl] = None
     last_updated: Optional[str] = None
     tags: List[str] = Field(default_factory=list)
@@ -274,7 +276,16 @@ class PyPIPackage(BaseModel):
 # --- Configuration & Mode Models ---
 
 
+class CodeSample(BaseModel):
+    label: str
+    description: str
+    url: HttpUrl
+
+
 class JobHuntingSettings(BaseModel):
+    projects_heading: str = "Projects"
+    code_samples: List[CodeSample] = Field(default_factory=list)
+    internal_job_search: bool = False
     enable_projects: bool = True
     project_visibility: ProjectVisibility = ProjectVisibility.CURATED
     highlight_skills: bool = True
@@ -339,6 +350,10 @@ class CMSConfig(BaseModel):
             if r.status == ResumeStatus.ACTIVE:
                 return str(r.url)
         return None
+
+    @property
+    def internal_job_search(self) -> bool:
+        return self.modes.current == SiteMode.JOB_HUNTING and self.modes.job_hunting.internal_job_search
 
     @property
     def current_mode_settings(self):

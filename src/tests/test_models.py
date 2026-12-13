@@ -52,3 +52,10 @@ def test_identity_featured_skill_rows_filtering() -> None:
     rows = identity.featured_skill_rows
 
     assert rows == [["Terraform", "Python"]]
+
+
+def test_skill_label_preserves_matching_name() -> None:
+    skill = Skill(name="Go", full_name="Go / Terratest")
+    assert skill.name == "Go"
+    assert skill.display() == "Go / Terratest"
+    assert Skill(name="Bash").display() == "Bash"

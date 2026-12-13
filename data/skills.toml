@@ -1,11 +1,10 @@
 [[skills]]
-category = "Devops"
+category = "DevOps"
 
 [[skills.skills]]
-name = "Typescript"
-full_name = "Typescript for AWS CDK"
+name = "TypeScript"
+full_name = "TypeScript / AWS CDK"
 featured = true
-level = "Expert"
 icon = "🌐"
 aliases = [
     "typescript",
@@ -14,9 +13,8 @@ aliases = [
 
 [[skills.skills]]
 name = "Terraform"
-full_name = "Terraform for AWS / HCL"
+full_name = "Terraform / HCL"
 featured = true
-level = "Expert"
 icon = "🪐"
 aliases = [
     "terraform",
@@ -25,9 +23,8 @@ aliases = [
 
 [[skills.skills]]
 name = "Go"
-full_name = "Go for Terratest"
+full_name = "Go / Terratest"
 featured = true
-level = "Good enough"
 icon = "🐹"
 aliases = [
     "go",
@@ -39,9 +36,8 @@ category = "Backend Development"
 
 [[skills.skills]]
 name = "Python"
-full_name = "Python for Serverless in AWS"
+full_name = "Python / AWS Lambda"
 featured = true
-level = "Expert"
 icon = "🐍"
 aliases = [
     "py",
@@ -54,7 +50,7 @@ aliases = [
 
 [[skills.skills]]
 name = "Postgres"
-full_name = "Postgres"
+full_name = "PostgreSQL"
 featured = true
 icon = "🐘"
 aliases = [
@@ -64,7 +60,7 @@ aliases = [
 
 [[skills.skills]]
 name = "DynamoDB"
-full_name = "AWS DynamoDB"
+full_name = "DynamoDB"
 featured = true
 icon = "🗄️"
 aliases = [
@@ -73,13 +69,12 @@ aliases = [
 ]
 
 [[skills]]
-category = "Build Master"
+category = "Build & Release Engineering"
 
 [[skills.skills]]
-name = "Gitlab Pipelines"
-full_name = "Gitlab Pipelines"
+name = "GitLab Pipelines"
+full_name = "GitLab CI/CD"
 featured = true
-level = "Expert"
 icon = "🦊"
 aliases = [
     "gitlab",
@@ -89,15 +84,21 @@ aliases = [
 
 [[skills.skills]]
 name = "Bash"
-full_name = "Bash for Gitlab"
+full_name = "Bash"
 featured = true
-level = "Very Good"
 icon = "`>_`"
 aliases = [
     "bash",
     "git-bash",
     "git bash",
 ]
+
+[[skills.skills]]
+name = "Docker"
+full_name = "Docker / ECR"
+featured = true
+icon = "🐳"
+aliases = ["ecr"]
 
 [[skills]]
 category = "Inbox - From Resume"
@@ -117,7 +118,6 @@ skills = [
     { name = "AWS API Gateway", level = "Competent", featured = false, aliases = [] },
     { name = "AWS ElastiCache", level = "Competent", featured = false, aliases = [] },
     { name = "OpenSearch/Elasticsearch", level = "Competent", featured = false, aliases = [] },
-    { name = "Docker", level = "Competent", featured = false, aliases = [] },
     { name = "Podman", level = "Competent", featured = false, aliases = [] },
     { name = "GitLab CI", level = "Competent", featured = false, aliases = [] },
     { name = "SonarQube", level = "Competent", featured = false, aliases = [] },

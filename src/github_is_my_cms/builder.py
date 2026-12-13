@@ -51,7 +51,7 @@ class SiteBuilder:
         # Setup Jinja2 Environment
         self.env = Environment(
             loader=FileSystemLoader(self.templates_dir),
-            autoescape=select_autoescape(["html", "xml"]),
+            autoescape=select_autoescape(["html", "xml", "html.j2"]),
             trim_blocks=True,
             lstrip_blocks=True,
         )
@@ -78,6 +78,13 @@ class SiteBuilder:
 
         # Extract Featured Projects
         featured_projects = [p for p in visible_projects if p.featured]
+
+        if self.config.modes.current == "job_hunting":
+            order = {
+                self._normalize_name_match(name): index
+                for index, name in enumerate(self.config.identity.job_hunting_projects)
+            }
+            featured_projects.sort(key=lambda p: order[self._normalize_name_match(p.name)])
 
         # Create Groups
         # Structure: { "Group Name": [Project, Project], ... }
@@ -133,17 +140,13 @@ class SiteBuilder:
         for group in self.config.identity.skills:
             for skill in group.skills:
                 skill_slug = self._slugify(skill.name)
-                skill.page_slug = skill_slug
+                skill.page_slug = None
 
                 # 2. Build the Search Set for this skill
                 # Normalize to lowercase for case-insensitive matching
                 search_terms = {skill.name.lower()}
                 if skill.aliases:
                     search_terms.update(t.lower() for t in skill.aliases)
-
-                # Populate the lookup map for Work Experience linking
-                for term in search_terms:
-                    self.skill_lookup_map[term] = skill_slug
 
                 matching_items = []
 
@@ -174,6 +177,9 @@ class SiteBuilder:
                                 matching_items.append(item)
 
                 if matching_items:
+                    skill.page_slug = skill_slug
+                    for term in search_terms:
+                        self.skill_lookup_map[term] = skill_slug
                     self.projects_by_skill[skill.name] = matching_items
 
         # Inject the lookup map into Jinja globals for use in templates
@@ -202,12 +208,12 @@ class SiteBuilder:
             logger.info(f"Processing {len(self.projects_by_skill)}")
 
         for skill_name, specific_projects in self.projects_by_skill.items():
-            print(skill_name, len(specific_projects))
+            logger.debug("%s: %d matches", skill_name, len(specific_projects))
             skill_slug = self._slugify(skill_name)
 
             # KEY FIX: passing 'skill_projects' (unique name), not 'projects'
             rendered = template.render(
-                skill_name=skill_name, skill_projects=specific_projects
+                skill_name=skill_name, skill_projects=specific_projects, nav_prefix="../"
             )
 
             (skills_out / f"{skill_slug}.html").write_text(rendered, encoding="utf-8")
@@ -253,7 +259,7 @@ class SiteBuilder:
 
             # Render template
             template = self.env.get_template(f"pages/{template_name}")
-            rendered = template.render()
+            rendered = "\n".join(line.rstrip() for line in template.render().splitlines()).strip() + "\n"
 
             # Write to docs/md/
             # Exception: Special handling for the Root README (language agnostic entry)
@@ -264,6 +270,8 @@ class SiteBuilder:
             else:
                 # Writes to docs/md/ (e.g., README.en.md, about.md)
                 (self.md_out / target_name).write_text(rendered, encoding="utf-8")
+                if target_name == "README.en.md":
+                    (self.root / target_name).write_text(rendered, encoding="utf-8")
                 logger.info(self.md_out / target_name)
                 count += 1
         if not count:

@@ -1,4 +1,3 @@
-{% extends "layouts/master.md.j2" %}
 {# --- MACRO DEFINITIONS --- #}
 {% macro section_talks() %}
 ## Talks & Presentations
@@ -23,35 +22,38 @@
 
 {% macro section_resumes() %}
 ## Resumes
+
 {% for r in resumes if r.status == "active" %}
 {{ r.icon or "📄" }} [{{ r.label }}]({{ r.url }}){% if r.description %} {{ r.description }}{% endif %}<br>
 {% endfor %}
 {% endmacro %}
 
 {% macro section_projects() %}
-## Projects
+## {{ mode.projects_heading or "Projects" }}
 
 {% if config.modes.current == "job_hunting" %}
 {# --- MODE: JOB HUNTING --- #}
-*Selected highlights. For a complete portfolio, [view the full project list](projects.md).*
+*Selected highlights. For a complete portfolio, [view the full project list]({{ catalog }}).*
 
 {# CHANGE: Loop over featured_projects only #}
 {% for project in featured_projects %}
-* **[{{ project.name }}]({{ project.url or project.repository_url }})**
+* **[{{ project.name }}]({{ project.repository_url or project.url }})**
   <br>{{ project.description }}
+{% if project.tags %}
   <br>_{{ project.tags | join(", ") }}_
+{% endif %}
 {% endfor %}
 
 {% else %}
 {# --- MODE: PROJECT PROMOTION --- #}
 {# Use featured highlights here as well, or full list? User requested "main README should only show featured" #}
 
-*Below are my featured projects. For a complete archive, see [Projects](projects.md).*
+*Below are my featured projects. For a complete archive, see [Projects]({{ catalog }}).*
 
 | Project | Status | Description |
 |:--------|:-------|:------------|
 {% for project in featured_projects %}
-| [{{ project.name }}]({{ project.url or project.repository_url }}) | {{ project.status }} | {{ project.description }} <br> <sub>Tags: {{ project.tags|join(", ") }}</sub> |
+| [{{ project.name }}]({{ project.repository_url or project.url }}) | {{ project.status }} | {{ project.description }} <br> <sub>Tags: {{ project.tags|join(", ") }}</sub> |
 {% endfor %}
 
 {% endif %}
@@ -59,7 +61,7 @@
 
 {% macro section_experience() %}
 ## Work Experience
-{% for role in work_experience %}
+{% for role in work_experience if role.featured %}
 ### {{ role.title }} @ {{ role.organization }}
 {{ role.summary }}
 {% if role.linked_projects %}
@@ -71,17 +73,33 @@
 
 
 
-{% block body %}
+{% set catalog = "https://github.com/" ~ identity.github_username ~ "/" ~ identity.github_username ~ "/blob/master/docs/md/projects.md" %}
 # {{ identity.name }}
 {{ identity.tagline }}
 
 {# --- LAYOUT LOGIC --- #}
 {# Important! No Leading whitepspace, this messes up the markdown formatter, etc. #}
 {% if config.modes.current == "job_hunting" %}
-{{ section_skills() }}
+{% if config.internal_job_search %}
+**{{ identity.content.internal_search_intro }}**
+{% else %}
+{{ identity.content.job_hunting_intro }}
+{% endif %}
+
+{% if mode.code_samples %}
+## Handwritten code samples
+
+{% for sample in mode.code_samples %}
+- [{{ sample.label }}]({{ sample.url }}) — {{ sample.description }}
+{% endfor %}
+{% endif %}
+
 {{ section_resumes() }}
-{{ section_experience() }}
 {{ section_projects() }}
+{{ section_skills() }}
+{% if not config.internal_job_search %}
+{{ section_experience() }}
+{% endif %}
 {% elif config.modes.current == "self_promotion" %}
 {{ section_skills() }}
 {{ section_talks() }}
@@ -91,4 +109,8 @@
 {{ section_projects() }}
 {{ section_skills() }}
 {% endif %}
-{% endblock %}
+
+## How To Evaluate this Portfolio
+
+- LLM generated code? This shows how I ship code on a team where I'm not necessarily the developer for all the code. Evaluate based on my demo, screen shots and user count. This was problem for evaluators since forever. Shipping code is a team sport.
+- Handwritten code? See [Interview Challenges](https://github.com/matthewdeanmartin/interview_challenges), which is always going to be handwritten.

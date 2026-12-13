@@ -1,53 +1,98 @@
-# data/resumes.toml
-
 [[resumes]]
-id = "cloud-engineer"
-label = "Cloud Engineer"
-url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_Cloud_Engineer_One_Page.pdf"
-format = "pdf"          # pdf | docx | html | md | other
-audience = "general"
-status = "active"       # active | expired | draft
-valid_from = "2024-12"
-icon = "📄"
-
-[[resumes]]
-id = "one-page"
-label = "One Page"
-url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_Resume_One_Page.pdf"
-format = "pdf"          # pdf | docx | html | md | other
-audience = "general"
-status = "active"       # active | expired | draft
-valid_from = "2024-12"
-icon = "📄"
-
-[[resumes]]
-id = "long-format"
-label = "Long Format"
-url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_Long_Format.pdf"
-format = "pdf"          # pdf | docx | html | md | other
-audience = "general"
-status = "active"       # active | expired | draft
-valid_from = "2024-12"
-icon = "📄"
-
-[[resumes]]
-id = "architect"
-label = "Architect"
-url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_Architect.pdf"
-format = "pdf"          # pdf | docx | html | md | other
-audience = "general"
-status = "active"       # active | expired | draft
-valid_from = "2024-12"
-icon = "📄"
-
-
-[[resumes]]
-id = "novelty-resume"
-label = "Novelty Resume for a Sensible Chuckle"
-url = "https://matthewdeanmartin.github.io/resume/browser/"
-format = "html"
+id = "devops-engineer"
+label = "DevOps Engineer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.pdf"
+format = "pdf"
 audience = "general"
 status = "active"
-valid_from = "2024-01"
-description = "Hire button and a fire button!"
-icon = "📄"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "aws-cloud-engineer"
+label = "AWS Cloud Engineer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_aws_cloud_engineer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "platform-engineer"
+label = "Platform Engineer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_platform_engineer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "site-reliability-engineer"
+label = "Site Reliability Engineer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_site_reliability_engineer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "python-developer"
+label = "Python Developer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_python_developer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "typescript-developer"
+label = "TypeScript Developer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_typescript_developer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "data-developer"
+label = "Data Developer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_data_developer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "dba"
+label = "DBA"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_dba.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "tech-lead"
+label = "Tech Lead"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_tech_lead.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "ai-engineer"
+label = "AI Engineer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_ai_engineer.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
+id = "generic-techie"
+label = "TypeScript, Python Developer and Cloud Engineer"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_generic_techie.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"

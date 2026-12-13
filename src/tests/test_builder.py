@@ -98,3 +98,37 @@ def test_builder_maps_skill_relationships(tmp_path: Path) -> None:
         "PyPIPackage",
     }
     assert builder.skill_lookup_map["py"] == "python"
+
+
+def test_professional_profile_modes() -> None:
+    from github_is_my_cms.models import SiteMode
+
+    builder = SiteBuilder(str(Path(__file__).resolve().parents[2]))
+    config = builder.config
+    notice = config.identity.content.internal_search_intro
+    assert notice
+    for mode, internal, visible in [
+        (SiteMode.JOB_HUNTING, True, True),
+        (SiteMode.JOB_HUNTING, False, False),
+        (SiteMode.PROJECT_PROMOTION, True, False),
+    ]:
+        config.modes.current = mode
+        config.modes.job_hunting.internal_job_search = internal
+        builder.env.globals["mode"] = config.current_mode_settings
+        for page in ("ROOT_README.md", "index.html"):
+            rendered = builder.env.get_template(f"pages/{page}.j2").render()
+            assert (notice in rendered) == visible
+            assert ("last_code_before_ai" in rendered) == (mode == SiteMode.JOB_HUNTING)
+            assert "HTTPX2 migration verification" not in rendered
+            if page == "ROOT_README.md":
+                assert rendered.count("pypi-profile-proof:") == 1
+            assert ("AI Projects" in rendered) == (mode == SiteMode.JOB_HUNTING)
+            if visible:
+                assert rendered.index("Handwritten code samples") < rendered.index("AI Projects")
+                for repo in ("ghost", "ai_shell", "paipi"):
+                    assert f"github.com/matthewdeanmartin/{repo}" in rendered
+                for repo in ("bash2gitlab", "bitrab", "c7n_make"):
+                    assert f"github.com/matthewdeanmartin/{repo}" not in rendered
+                assert rendered.count(".pdf") == 11
+                assert "capital_one" not in rendered
+                assert "Novelty Resume" not in rendered

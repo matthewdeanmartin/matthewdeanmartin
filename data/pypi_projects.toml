@@ -1,23 +1,24 @@
 [[packages]]
 package_name = "ai-shell"
-downloads_monthly = 0
-version = "1.0.4"
-summary = "Filesystem Shell interface that an OpenAI Assitant can use as a tool."
-docs_url = "https://github.com/matthewdeanmartin/ai_shell"
-last_updated = "2025-12-21"
+version = "2.0.0"
+summary = "Safer, sandboxed token-aware filesystem tools for LLM agents."
+docs_url = "https://pypi.org/project/ai-shell/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/ai_shell"
 tags = [
-    "openai",
-    "chatgpt",
+    "agent",
+    "filesystem",
+    "llm",
+    "shell",
+    "tools",
 ]
 
 [[packages]]
 package_name = "awscli-local-win"
-downloads_monthly = 0
 version = "0.26.0"
 summary = "Thin wrapper around the 'aws' command line interface for use with LocalStack *for Windows*."
 docs_url = "https://pypi.org/project/awscli-local-win/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/awscli-local"
 tags = [
     "aws",
@@ -28,11 +29,10 @@ tags = [
 
 [[packages]]
 package_name = "bash2gitlab"
-downloads_monthly = 0
-version = "0.9.9"
+version = "0.10.1"
 summary = "Compile bash to gitlab pipeline yaml"
 docs_url = "https://pypi.org/project/bash2gitlab/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/bash2gitlab"
 tags = [
     "bash",
@@ -40,12 +40,24 @@ tags = [
 ]
 
 [[packages]]
+package_name = "bash2yaml"
+version = "1.0.0"
+summary = "Compile bash to pipeline yaml- Gitlab, GitHub and more"
+docs_url = "https://pypi.org/project/bash2yaml/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/bash2yaml"
+tags = [
+    "bash",
+    "github",
+    "gitlab",
+]
+
+[[packages]]
 package_name = "bitrab"
-downloads_monthly = 0
-version = "0.1.0"
-summary = "Compile bash to gitlab pipeline yaml"
+version = "0.5.0"
+summary = "Run GitLab CI pipelines locally"
 docs_url = "https://pypi.org/project/bitrab/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/bitrab"
 tags = [
     "bash",
@@ -54,11 +66,10 @@ tags = [
 
 [[packages]]
 package_name = "bug-trail"
-downloads_monthly = 0
 version = "3.0.0"
 summary = "Local static html error logger to use while developing python code."
 docs_url = "https://pypi.org/project/bug-trail/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/bug_trail"
 tags = [
     "error",
@@ -70,11 +81,10 @@ tags = [
 
 [[packages]]
 package_name = "bug-trail-core"
-downloads_monthly = 0
 version = "3.1.0"
 summary = "Local static html error logger to use while developing python code."
 docs_url = "https://pypi.org/project/bug-trail-core/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/bug_trail_core"
 tags = [
     "error",
@@ -86,11 +96,10 @@ tags = [
 
 [[packages]]
 package_name = "caniuseonlywheels"
-downloads_monthly = 0
 version = "1.0.11"
 summary = "Can I switch to installing only using wheels and never sdist?"
 docs_url = "https://github.com/matthewdeanmartin/caniuseonlywheels"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/caniuseonlywheels"
 tags = [
     "supply-chain",
@@ -99,27 +108,11 @@ tags = [
 
 [[packages]]
 package_name = "cli-tool-audit"
-downloads_monthly = 0
-version = "3.1.0"
-summary = "Audit for existence and version number of cli tools."
-docs_url = "https://github.com/matthewdeanmartin/cli_tool_audit"
-last_updated = "2025-12-21"
 github_repo = "matthewdeanmartin/cli_tool_audit"
-tags = [
-    "cli",
-    "tooling",
-    "version",
-    "numbers",
-]
-
-[[packages]]
-package_name = "cli_tool_audit"
-github_repo = "matthewdeanmartin/cli_tool_audit"
-version = "3.1.0"
+version = "3.2.0"
 summary = "Audit for existence and version number of cli tools."
-downloads_monthly = 1200
-last_updated = "2025-12-21"
-docs_url = "https://github.com/matthewdeanmartin/cli_tool_audit"
+last_updated = "2026-12-12"
+docs_url = "https://pypi.org/project/cli-tool-audit/"
 tags = [
     "cli",
     "tooling",
@@ -129,11 +122,10 @@ tags = [
 
 [[packages]]
 package_name = "dashc"
-downloads_monthly = 0
 version = "0.1.1"
 summary = "Tool to generate python -c bash as if it were a package format."
 docs_url = "https://pypi.org/project/dashc/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/dashc"
 tags = [
     "bash",
@@ -143,11 +135,10 @@ tags = [
 [[packages]]
 package_name = "dedlin"
 github_repo = "matthewdeanmartin/dedlin"
-version = "1.19.4"
+version = "1.20.0"
 summary = "Line editor, edlin clone with many improvements"
-downloads_monthly = 543
-docs_url = "https://github.com/matthewdeanmartin/dedlin"
-last_updated = "2025-12-21"
+docs_url = "https://pypi.org/project/dedlin/"
+last_updated = "2026-12-12"
 tags = [
     "editor",
     "edlin",
@@ -156,34 +147,72 @@ tags = [
 ]
 
 [[packages]]
+package_name = "do-i-need-to-upgrade"
+version = "0.1.0"
+summary = "Drop-in application self-upgrade checker and vulnerability auditor"
+docs_url = "https://pypi.org/project/do-i-need-to-upgrade/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/do_i_need_to_upgrade"
+tags = [
+    "do_i_need_to_upgrade",
+    "pypi",
+    "self-update",
+    "update-checker",
+    "upgrade",
+]
+
+[[packages]]
+package_name = "dont-be-lazy"
+version = "0.1.2"
+summary = "Tool that finds evidence of past skipped linting"
+docs_url = "https://pypi.org/project/dont-be-lazy/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/dont_be_lazy"
+tags = [
+    "dont_be_lazy",
+]
+
+[[packages]]
 package_name = "examexam"
-downloads_monthly = 0
 version = "0.1.8"
 summary = "Let LLM generate tests, validate test, and then you take them. Useful for certs."
 docs_url = "https://pypi.org/project/examexam/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = ""
 tags = []
 
 [[packages]]
 package_name = "find-known-secrets"
-downloads_monthly = 0
 version = "1.3.0"
 summary = "Lossy python to markdown serializer"
 docs_url = "https://github.com/matthewdeanmartin/find_known_secrets"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/find_known_secrets"
 tags = [
     "secrets",
 ]
 
 [[packages]]
+package_name = "ftplib-gui"
+version = "0.1.0"
+summary = "Desktop FTP/FTPS client with a Tkinter GUI, saved profiles, and transfer queue"
+docs_url = "https://pypi.org/project/ftplib-gui/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/ftplib_gui"
+tags = [
+    "file-transfer",
+    "ftp",
+    "ftps",
+    "gui",
+    "tkinter",
+]
+
+[[packages]]
 package_name = "git-mirror"
-downloads_monthly = 0
 version = "0.3.8"
 summary = "Make your local git repos look like github or gitlab. See readme for how this differs from the many other multi-repo tools."
 docs_url = "https://github.com/matthewdeanmartin/git_mirror"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/git_mirror"
 tags = [
     "git",
@@ -193,22 +222,34 @@ tags = [
 ]
 
 [[packages]]
+package_name = "gui4aws"
+version = "1.2.1"
+summary = "Tkinter GUI for AWS"
+docs_url = "https://pypi.org/project/gui4aws/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/gui4aws"
+tags = [
+    "aws",
+    "gui",
+    "gui4aws",
+    "tkinter",
+]
+
+[[packages]]
 package_name = "hermetic-seal"
-downloads_monthly = 0
-version = "0.1.0"
+version = "1.0.0"
 summary = "User-space sandbox runner for Python console scripts"
 docs_url = "https://pypi.org/project/hermetic-seal/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = ""
 tags = []
 
 [[packages]]
 package_name = "hissbytenotation"
-downloads_monthly = 0
-version = "0.2.0"
-summary = "Serialize and deserialize data to python source notation (hbn)"
-docs_url = "https://github.com/matthewdeanmartin/hissbytenotation"
-last_updated = "2025-12-21"
+version = "0.4.0"
+summary = "Serialize and deserialize data to ordinary python source notation (hbn)"
+docs_url = "https://pypi.org/project/hissbytenotation/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/hissbytenotation"
 tags = [
     "serializer",
@@ -217,25 +258,83 @@ tags = [
 ]
 
 [[packages]]
+package_name = "insecure-tree"
+version = "0.2.0"
+summary = "Audit GitHub Actions security posture of your Python dependency tree using zizmor"
+docs_url = "https://pypi.org/project/insecure-tree/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/insecure_tree"
+tags = [
+    "audit",
+    "dependencies",
+    "devsecops",
+    "github-actions",
+    "security",
+    "supply-chain",
+    "zizmor",
+]
+
+[[packages]]
 package_name = "jiggle-version"
-downloads_monthly = 0
-version = "2.1.0"
+version = "2.2.2"
 summary = "Increment version number found in source code without regex"
 docs_url = "https://pypi.org/project/jiggle-version/"
-last_updated = "2025-12-21"
-github_repo = ""
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/jiggle_version"
 tags = [
     "version",
     "version-numbers",
 ]
 
 [[packages]]
+package_name = "keepachangelog-manager-fork"
+version = "6.10.1"
+summary = "Python package allowing you to manage your CHANGELOG.md files"
+docs_url = "https://pypi.org/project/keepachangelog-manager-fork/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/keepachangelog-manager"
+tags = []
+
+[[packages]]
+package_name = "keynest"
+version = "0.1.0"
+summary = "Developer secret workbench: a pure-Python keystore with GUI and CLI for OS keyring and AWS Secrets Manager"
+docs_url = "https://pypi.org/project/keynest/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/keynest"
+tags = [
+    "aws",
+    "cli",
+    "credentials",
+    "developer-tools",
+    "gui",
+    "keyring",
+    "secrets",
+    "secrets-manager",
+    "tkinter",
+    "vault",
+]
+
+[[packages]]
+package_name = "lights-off"
+version = "0.1.0"
+summary = "An accessible Mastodon client for screen reader users, fork of Quinter"
+docs_url = "https://pypi.org/project/lights-off/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/lights-off"
+tags = [
+    "accessibility",
+    "mastodon",
+    "screen-reader",
+    "wxpython",
+]
+
+[[packages]]
 package_name = "mainframer"
-downloads_monthly = 0
 version = "0.2.0"
 summary = "GnuCOBOL environment and package manager."
 docs_url = "https://github.com/matthewdeanmartin/mainframer"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/mainframer"
 tags = [
     "cobol",
@@ -244,11 +343,10 @@ tags = [
 
 [[packages]]
 package_name = "markdown-to-json"
-downloads_monthly = 0
 version = "2.1.2"
 summary = "Markdown to dict and json deserializer"
 docs_url = "https://github.com/njvack/markdown-to-json"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "njvack/markdown-to-json"
 tags = [
     "serializer",
@@ -258,11 +356,10 @@ tags = [
 
 [[packages]]
 package_name = "markmodule"
-downloads_monthly = 0
 version = "0.3.0"
 summary = "Import python code in markdown as module"
 docs_url = "https://github.com/matthewdeanmartin/markmodule"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/markmodule"
 tags = [
     "markdown",
@@ -270,37 +367,77 @@ tags = [
 
 [[packages]]
 package_name = "markpickle"
-downloads_monthly = 0
-version = "1.6.1"
+version = "2.0.0"
 summary = "Lossy python to markdown serializer"
-docs_url = "https://github.com/matthewdeanmartin/markpickle"
-last_updated = "2025-12-21"
+docs_url = "https://pypi.org/project/markpickle/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/markpickle"
 tags = [
-    "serializer",
     "deserializer",
     "markdown",
+    "serializer",
 ]
 
 [[packages]]
 package_name = "mastodon-finder"
-downloads_monthly = 0
 version = "0.2.0"
 summary = "Search for mastodon profiles, use mechanical and LLM filtering."
 docs_url = "https://pypi.org/project/mastodon-finder/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/mastodon-finder"
 tags = [
     "mastodon",
 ]
 
 [[packages]]
+package_name = "mastodon-is-my-blog"
+version = "0.6.0"
+summary = "A personal Mastodon reader and blog management tool"
+docs_url = "https://pypi.org/project/mastodon-is-my-blog/"
+last_updated = "2026-12-12"
+github_repo = "matthewmartin/mastodon_is_my_blog"
+tags = [
+    "blog",
+    "fediverse",
+    "mastodon",
+]
+
+[[packages]]
+package_name = "mastodon-mock"
+version = "0.8.0"
+summary = "Stateful in-memory/SQLite mock of the Mastodon REST API for testing Mastodon clients"
+docs_url = "https://pypi.org/project/mastodon-mock/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/mastodon_mock"
+tags = [
+    "fastapi",
+    "fediverse",
+    "mastodon",
+    "mastodon.py",
+    "mock",
+    "rest-api",
+    "testing",
+]
+
+[[packages]]
+package_name = "matthewdeanmartin"
+version = "0.1.0"
+summary = "PyPI profile data and plugin for pypi-profile — Matthew Martin's packages."
+docs_url = "https://pypi.org/project/matthewdeanmartin/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/matthewdeanmartin_pypi"
+tags = [
+    "plugin",
+    "profile",
+    "pypi",
+]
+
+[[packages]]
 package_name = "metametameta"
-downloads_monthly = 0
-version = "0.1.5"
+version = "0.1.14"
 summary = "Generate __about__.py with dunder meta."
 docs_url = "https://pypi.org/project/metametameta/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/metametameta"
 tags = [
     "metadata",
@@ -309,11 +446,10 @@ tags = [
 
 [[packages]]
 package_name = "navio-builder-win"
-downloads_monthly = 0
 version = "1.1.0"
 summary = "navio-builder, without sh dependency, works on windows."
 docs_url = "https://github.com/matthewdeanmartin/navio-builder/tree/pypi_branch"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/navio-builder"
 tags = [
     "devops",
@@ -323,25 +459,60 @@ tags = [
 
 [[packages]]
 package_name = "openmock"
-downloads_monthly = 0
-version = "3.1.5"
-summary = "Python OpenSearch Mock for test purposes"
+version = "3.3.0"
+summary = "Stateful in-memory OpenSearch mock for testing synchronous and asynchronous Python code"
 docs_url = "https://pypi.org/project/openmock/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/openmock"
 tags = [
+    "asyncio",
+    "mock",
     "mocking",
     "opensearch",
+    "opensearch-py",
+    "test-double",
     "testing",
+    "unit-testing",
+]
+
+[[packages]]
+package_name = "pathkeeper"
+version = "0.1.4"
+summary = "PATH backup, restore, and repair tool"
+docs_url = "https://pypi.org/project/pathkeeper/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/pathkeeper"
+tags = [
+    "path",
+]
+
+[[packages]]
+package_name = "pftw"
+version = "0.1.4"
+summary = "Install official Python on Windows without the Store, MSI or Python Install Manager"
+docs_url = "https://pypi.org/project/pftw/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/python_for_the_win"
+tags = []
+
+[[packages]]
+package_name = "pip-ui-tkinter"
+version = "0.2.0"
+summary = "A pip UI tool"
+docs_url = "https://pypi.org/project/pip-ui-tkinter/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/pip_ui"
+tags = [
+    "pip",
+    "pip-ui-tkinter",
 ]
 
 [[packages]]
 package_name = "pyanide"
-downloads_monthly = 0
 version = "1.1.0"
 summary = "Tools for killing processes and keeping them dead."
 docs_url = "https://github.com/matthewdeanmartin/pyanide"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/pyanide"
 tags = [
     "kill",
@@ -350,11 +521,10 @@ tags = [
 
 [[packages]]
 package_name = "pycodetags"
-downloads_monthly = 0
-version = "0.6.0"
-summary = "TODOs in source code as a first class construct, follows PEP350"
+version = "0.8.1"
+summary = "Structured code tags with explicit TDG and extended PEP-350 schemas"
 docs_url = "https://pypi.org/project/pycodetags/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/pycodetags"
 tags = [
     "FIXME",
@@ -370,11 +540,10 @@ tags = [
 
 [[packages]]
 package_name = "pycodetags-issue-tracker"
-downloads_monthly = 0
-version = "0.3.0"
+version = "0.4.0"
 summary = "Plugin for pycodetags to track issues, e.g. bugs, TODO, etc in your code"
 docs_url = "https://pypi.org/project/pycodetags-issue-tracker/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = ""
 tags = [
     "FIXME",
@@ -390,25 +559,23 @@ tags = [
 
 [[packages]]
 package_name = "pydoc-fork"
-downloads_monthly = 0
-version = "3.3.0"
+version = "3.4.0"
 summary = "Fork of cpython's pydoc module to do just html document generation"
-docs_url = "https://github.com/matthewdeanmartin/pydoc_fork"
-last_updated = "2025-12-21"
+docs_url = "https://pypi.org/project/pydoc-fork/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/pydoc_fork"
 tags = [
-    "pydoc",
     "html",
     "documentation",
+    "pydoc",
 ]
 
 [[packages]]
 package_name = "pypi-librarian"
-downloads_monthly = 0
 version = "0.1.9"
 summary = "Pypi metadata client. Client for metadata related API endpoints for Pypi."
 docs_url = "https://github.com/matthewdeanmartin/pypi_librarian"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/pypi_librarian"
 tags = [
     "pypi",
@@ -417,25 +584,35 @@ tags = [
 ]
 
 [[packages]]
+package_name = "pypi-profile"
+version = "0.3.0"
+summary = "The missing PyPI(tm) profile page — link your profile with signatures. Not associated with PSF."
+docs_url = "https://pypi.org/project/pypi-profile/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/matthewdeanmartin_pypi"
+tags = [
+    "profile",
+    "pypi",
+]
+
+[[packages]]
 package_name = "python3-alias"
-downloads_monthly = 0
-version = "1.0.3"
+version = "1.1.0"
 summary = "Hack to deal with a missing python3 alias on Windows"
-docs_url = "https://github.com/matthewdeanmartin/python3"
-last_updated = "2025-12-21"
+docs_url = "https://pypi.org/project/python3-alias/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/python3"
 tags = [
-    "python3",
     "alias",
+    "python3",
 ]
 
 [[packages]]
 package_name = "random-names"
-downloads_monthly = 0
 version = "0.2.0"
 summary = "Convert int to random name, like tree_dance and convert it back to same int."
 docs_url = "https://github.com/matthewdeanmartin/random_names"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/random_names"
 tags = [
     "mneumonic",
@@ -445,11 +622,10 @@ tags = [
 
 [[packages]]
 package_name = "raypack"
-downloads_monthly = 0
 version = "0.4.0"
 summary = "Unofficial AWS Glue Ray.io packaging tool. Pure python or cross platform."
 docs_url = "https://github.com/matthewdeanmartin/raypack"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/raypack"
 tags = [
     "awsglue",
@@ -459,12 +635,51 @@ tags = [
 ]
 
 [[packages]]
+package_name = "rmarc"
+version = "5.4.0"
+summary = "Pymarc compaitible reimplementation in Rust."
+docs_url = "https://pypi.org/project/rmarc/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/rmarc"
+tags = [
+    "bash",
+    "gitlab",
+    "github",
+]
+
+[[packages]]
+package_name = "safari-writer"
+version = "0.1.5"
+summary = "A UI-compatible clone of AtariWriter, built with Textual"
+docs_url = "https://pypi.org/project/safari-writer/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/safari-writer"
+tags = [
+    "editor",
+    "retro",
+]
+
+[[packages]]
+package_name = "safe-whale"
+version = "0.1.0"
+summary = "Run Python CLI tools safely in Docker containers — as easy as pipx"
+docs_url = "https://pypi.org/project/safe-whale/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/safe_whale"
+tags = [
+    "containers",
+    "docker",
+    "pipx",
+    "safe-whale",
+    "tkinter",
+]
+
+[[packages]]
 package_name = "skip-trace"
-downloads_monthly = 0
 version = "0.1.1"
 summary = "Ownership Attribution for Python Packages"
 docs_url = "https://pypi.org/project/skip-trace/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/skip-trace"
 tags = [
     "PEP",
@@ -482,11 +697,10 @@ tags = [
 
 [[packages]]
 package_name = "so-pip"
-downloads_monthly = 0
 version = "0.3.0"
 summary = "Generate packages from Stackoverflow answers"
 docs_url = "https://github.com/matthewdeanmartin/so_pip"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/so_pip"
 tags = [
     "packaging",
@@ -495,11 +709,10 @@ tags = [
 
 [[packages]]
 package_name = "sparkle-log"
-downloads_monthly = 0
 version = "0.4.0"
 summary = "Write sparkline graphs of CPU and memory usage to your logs."
 docs_url = "https://github.com/matthewdeanmartin/sparkle_log"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/sparkle_log"
 tags = [
     "monitoring",
@@ -508,11 +721,10 @@ tags = [
 
 [[packages]]
 package_name = "termcolor-whl"
-downloads_monthly = 0
 version = "1.1.3"
 summary = "ANSI Color formatting for output in terminal, fork of termcolor, maintained as of 2023 by Matthew Martin"
 docs_url = "https://github.com/matthewdeanmartin/termcolor"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/termcolor"
 tags = [
     "terminals",
@@ -521,11 +733,10 @@ tags = [
 
 [[packages]]
 package_name = "terminaltables-whl"
-downloads_monthly = 0
 version = "3.1.2"
 summary = "Generate simple tables in terminals from a nested list of strings. (has wheels!)"
 docs_url = "https://github.com/matthewdeanmartin/terminaltables"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/terminaltables"
 tags = [
     "Shell",
@@ -538,38 +749,49 @@ tags = [
 
 [[packages]]
 package_name = "terminaltables3"
-downloads_monthly = 0
-version = "4.0.0"
+version = "4.1.0"
 summary = "Generate simple tables in terminals from a nested list of strings. Fork of terminaltables."
-docs_url = "https://github.com/matthewdeanmartin/terminaltables3"
-last_updated = "2025-12-21"
+docs_url = "https://pypi.org/project/terminaltables3/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/terminaltables3"
 tags = [
-    "Shell",
-    "Bash",
     "ANSI",
     "ASCII",
-    "terminal",
+    "Bash",
+    "Shell",
     "tables",
+    "terminal",
+]
+
+[[packages]]
+package_name = "tkstatistics"
+version = "0.0.1"
+summary = "Statistics Application using only the Python Standard Library."
+docs_url = "https://pypi.org/project/tkstatistics/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/tkstatistics"
+tags = [
+    "preregistration",
+    "reproducibility",
+    "statistics",
+    "tkinter",
 ]
 
 [[packages]]
 package_name = "totalhelp"
-downloads_monthly = 0
 version = "0.1.1"
 summary = "Print help for all commands and subcommands for argparse applications"
 docs_url = "https://pypi.org/project/totalhelp/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/totalhelp"
 tags = []
 
 [[packages]]
 package_name = "troml-dev-status"
-downloads_monthly = 0
-version = "0.6.0"
+version = "0.8.0"
 summary = "Objectively infer PyPI Development Status classifiers from code and release artifacts."
 docs_url = "https://pypi.org/project/troml-dev-status/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/troml_dev_status"
 tags = [
     "development",
@@ -581,22 +803,48 @@ tags = [
 ]
 
 [[packages]]
+package_name = "tuochat"
+version = "0.8.2"
+summary = "Nonagentic coding client for GitLab(tm) Duo"
+docs_url = "https://pypi.org/project/tuochat/"
+last_updated = "2026-12-12"
+github_repo = ""
+tags = [
+    "ai",
+    "chat",
+    "duo",
+    "gitlab",
+    "semi-agentic",
+]
+
+[[packages]]
 package_name = "untruncate-json"
-downloads_monthly = 0
-version = "1.1.0"
-summary = "Cleans up truncated json files."
-docs_url = "https://github.com/matthewdeanmartin/untruncate_json/"
-last_updated = "2025-12-21"
+version = "1.2.0"
+summary = "Make truncated json valid again by adding missing closing characters."
+docs_url = "https://pypi.org/project/untruncate-json/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/untruncate_json"
-tags = []
+tags = [
+    "json",
+]
+
+[[packages]]
+package_name = "urllib-gui"
+version = "0.2.0"
+summary = "A gui for urllib. Something between curl and postman and a browser. Almost all stdlib"
+docs_url = "https://pypi.org/project/urllib-gui/"
+last_updated = "2026-12-12"
+github_repo = "matthewdeanmartin/urllib_gui"
+tags = [
+    "urllib_gui",
+]
 
 [[packages]]
 package_name = "whats-that-code"
-downloads_monthly = 0
-version = "0.2.0"
+version = "0.3.1"
 summary = "Guess programming language from a string or file."
-docs_url = "https://github.com/matthewdeanmartin/whats_that_code"
-last_updated = "2025-12-21"
+docs_url = "https://pypi.org/project/whats-that-code/"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/whats_that_code"
 tags = [
     "language",
@@ -608,10 +856,9 @@ tags = [
 
 [[packages]]
 package_name = "xkcd-random-four"
-downloads_monthly = 0
 version = "0.1.1"
 summary = "Drop in replacment for random that always returns 4 or 4/6"
 docs_url = "https://pypi.org/project/xkcd-random-four/"
-last_updated = "2025-12-21"
+last_updated = "2026-12-12"
 github_repo = "matthewdeanmartin/xkcd-random"
 tags = []

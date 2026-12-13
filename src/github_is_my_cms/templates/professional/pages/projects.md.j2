@@ -6,14 +6,14 @@
 | Project | Status | Description |
 |:--------|:-------|:------------|
 {% for project in projects %}
-| [{% if project.featured %}★ {% endif %}{{ project.name }}]({{ project.url or project.repository_url }}) | {{ project.status }} | {{ project.description }} <br> <sub>Tags: {{ project.tags|join(", ") }}</sub> |
+| [{% if project.featured %}★ {% endif %}{{ project.name }}]({{ project.url or project.repository_url }}) | {{ project.status }} | {{ project.description|replace("|", "&#124;") }} <br> <sub>Tags: {{ project.tags|join(", ") }}</sub> |
 {% endfor %}
 
 ## PyPI Packages
 
-| Package | Version | Downloads | Summary |
-|:--------|:--------|:----------|:--------|
+| Package | Version | Summary | Downloads/mo |
+|:--------|:--------|:--------|:--------|
 {% for pkg in pypi %}
-| [{% if pkg.featured %}★ {% endif %}{{ pkg.package_name }}]({{ pkg.docs_url or "https://pypi.org/project/" ~ pkg.package_name }}) | {{ pkg.version }} | {{ pkg.downloads_monthly }} | {{ pkg.summary }} |
+| [{% if pkg.featured %}★ {% endif %}{{ pkg.package_name }}]({{ "https://pypi.org/project/" ~ pkg.package_name }}) | {{ pkg.version }} | {{ pkg.summary|replace("|", "&#124;") }} | N/A |
 {% endfor %}
 {% endblock %}

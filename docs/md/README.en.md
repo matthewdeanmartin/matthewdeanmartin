@@ -1,41 +1,55 @@
 # Matthew Dean Martin
+Python, AWS, DevOps and release engineering
 
-Pythonist, Devops Engineer, and Govtech Specialist | Herndon, Virginia, USA
-[Home](../../README.md) • [Projects](projects.md) • [API](../apis/openapi.yaml)
+**I’m looking for my next project within Booz Allen Hamilton. If your team needs a backend Python or TypeScript developer or someone to own builds on Gitlab, releases or AWS deployments, please reach out through the Booz Allen directory.**
 
-______________________________________________________________________
+## Handwritten code samples
 
-# Matthew Dean Martin
+- [Dedlin](https://github.com/matthewdeanmartin/dedlin/tree/last_code_before_ai) — A Python line editor with its own command parser and tests.
+- [jiggle_version](https://github.com/matthewdeanmartin/jiggle_version/tree/last_code_before_ai) — A release tool that finds inconsistent package versions across files.
+- [Toki Pona parser](https://github.com/matthewdeanmartin/tokipona.parser/tree/last_code_before_ai) — A C# grammar parser that breaks sentences into phrases.
 
-Pythonist, Devops Engineer, and Govtech Specialist
+## Resumes
 
-## Projects
+📄 [DevOps Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.pdf)<br>
+📄 [AWS Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_aws_cloud_engineer.pdf)<br>
+📄 [Platform Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_platform_engineer.pdf)<br>
+📄 [Site Reliability Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_site_reliability_engineer.pdf)<br>
+📄 [Python Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_python_developer.pdf)<br>
+📄 [TypeScript Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_typescript_developer.pdf)<br>
+📄 [Data Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_data_developer.pdf)<br>
+📄 [DBA](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_dba.pdf)<br>
+📄 [Tech Lead](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_tech_lead.pdf)<br>
+📄 [AI Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_ai_engineer.pdf)<br>
+📄 [TypeScript, Python Developer and Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_generic_techie.pdf)<br>
 
-*Below are my featured projects. For a complete archive, see [Projects](projects.md).*
+## AI Projects
 
-| Project                                                                | Status | Description                                                                                                                                                                                                          |
-| :--------------------------------------------------------------------- | :----- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [bash2gitlab](https://bash2gitlab.readthedocs.io/en/latest/)           | active | Compile bash to yaml pipelines to get IDE support for bash and import bash from template repos <br> <sub>Tags: gitlab, gitlab-ci</sub>                                                                               |
-| [bitrab](https://github.com/matthewdeanmartin/bitrab)                  | active | A pipeline runner that runs Gitlab syntax pipelines without docker or admin rights. Minimal feature set. <br> <sub>Tags: automation, ci, devops, gitlab, minimalism, no-docker, pipeline</sub>                       |
-| [dashc](https://github.com/matthewdeanmartin/dashc)                    | active | Compile your code into a `python -c "..."` string executable in shell without filesystem access. <br> <sub>Tags: cli-tools, code-compiler, executable, programming, python, shell, no-filesystem-access</sub>        |
-| [examexam](https://github.com/matthewdeanmartin/examexam)              | active | Exam practice with LLM (AI) integrations <br> <sub>Tags: ai, education, exam, llm, practice</sub>                                                                                                                    |
-| [hermetic](https://github.com/matthewdeanmartin/hermetic)              | active | run a python tool with certain APIs disabled <br> <sub>Tags: cli-tool, configuration, development-tools, python, security</sub>                                                                                      |
-| [paipi](https://github.com/matthewdeanmartin/paipi)                    | active | Pypi search, except the backend is an LLM's pixelated memory of Pypi. <br> <sub>Tags: code-generation, llm-search, pypi, python-packaging</sub>                                                                      |
-| [pycodetags](https://pycodetags.readthedocs.io/en/latest/)             | active | PEP350 Code Tags. Data in your comments. <br> <sub>Tags: codetags, pep-350, pep350, pycodetags</sub>                                                                                                                 |
-| [skip_trace](https://github.com/matthewdeanmartin/skip_trace)          | active | Who owns your dependencies <br> <sub>Tags: pypi, supply-chain-security</sub>                                                                                                                                         |
-| [totalhelp](https://github.com/matthewdeanmartin/totalhelp)            | active | View help for all commands and subcommands for arbitrary commands or augment your app to do so. <br> <sub>Tags: automation, cli-tools, command-line, documentation, help, user-guide, application-augmentation</sub> |
-| [troml_dev_status](https://troml-dev-status.readthedocs.io/en/latest/) | active | Project inspired by troml to suggest a Development Status based solely on objective criteria. <br> <sub>Tags: development-status, python-packaging, trove-classifiers</sub>                                          |
+*Selected highlights. For a complete portfolio, [view the full project list](https://github.com/matthewdeanmartin/matthewdeanmartin/blob/master/docs/md/projects.md).*
+
+* **[ghost](https://github.com/matthewdeanmartin/ghost)**
+  <br>Ghost in th Shell - openclaw-like bot optimized for 4gb VRAM
+  <br>_claw, granite4_
+* **[ai_shell](https://github.com/matthewdeanmartin/ai_shell)**
+  <br>OpenAI-centric shell for giving safe, chat-optimized, filesystem access to an Assistant as a "tool"
+  <br>_ai-shell, llm-sandbox_
+* **[paipi](https://github.com/matthewdeanmartin/paipi)**
+  <br>Pypi search, except the backend is an LLM's pixelated memory of Pypi.
+  <br>_code-generation, llm-search, pypi, python-packaging_
+
 
 ## Skills
+I am a full stack developer. I have also been doing AWS Cloud and DevOps work. I write code and know how to ship in a govtech environment.
 
-I used to be a full stack developer, I evolved into tech lead and most recently devops work. I write code and know how to ship in a govtech environment.
+| DevOps | Backend Development | Build & Release Engineering |
+| -------- | --------------------- | ----------------------------- |
+| 🌐 TypeScript / AWS CDK<br> | 🐍 Python / AWS Lambda<br> | 🦊 GitLab CI/CD<br> |
+| 🪐 Terraform / HCL<br> | 🐘 PostgreSQL<br> | `>_` Bash<br> |
+| 🐹 Go / Terratest<br> | 🗄️ DynamoDB<br> | 🐳 Docker / ECR<br> |
 
-| Devops                     | Backend Development    | Build Master                     |
-| -------------------------- | ---------------------- | -------------------------------- |
-| 🌐 Typescript - Expert<br> | 🐍 Python - Expert<br> | 🦊 Gitlab Pipelines - Expert<br> |
-| 🪐 Terraform - Expert<br>  | 🐘 Postgres<br>        | `>_` Bash - Very Good<br>        |
-| 🐹 Go - Good enough<br>    | 🗄️ DynamoDB<br>        | <br>                             |
 
-______________________________________________________________________
 
-*Generated by github-is-my-cms | 2025-12-21 16:49:53.822370*
+## How To Evaluate this Portfolio
+
+- LLM generated code? This shows how I ship code on a team where I'm not necessarily the developer for all the code. Evaluate based on my demo, screen shots and user count. This was problem for evaluators since forever. Shipping code is a team sport.
+- Handwritten code? See [Interview Challenges](https://github.com/matthewdeanmartin/interview_challenges), which is always going to be handwritten.

@@ -19,6 +19,28 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "activist"
+name = "activist"
+description = "An ethical human-in-the-loop bot that wants to advocate for an issue"
+url = "https://matthewdeanmartin.github.io/activist/demo/"
+repository_url = "https://github.com/matthewdeanmartin/activist"
+tags = [
+    "advocacy",
+    "automation",
+    "bot-development",
+    "ethical-ai",
+    "human-in-the-loop",
+    "machine-learning",
+    "social-impact",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "ai_fish_tank"
 name = "ai_fish_tank"
 description = "Fish tank that has a story going on"
@@ -39,15 +61,42 @@ primary_language = "Python"
 slug = "ai_shell"
 name = "ai_shell"
 description = "OpenAI-centric shell for giving safe, chat-optimized, filesystem access to an Assistant as a \"tool\""
-url = "https://matthewdeanmartin.github.io/ai_shell/ai_shell/index.html"
+url = "https://matthewdeanmartin.github.io/ai_shell/ai_shell.html"
 tags = [
-    "openai-api",
-    "openai-assistant-api",
-    "openai-chatgpt",
+    "ai-shell",
+    "llm-sandbox",
 ]
-status = "archived"
+status = "active"
 repository_url = "https://github.com/matthewdeanmartin/ai_shell"
+primary_language = "HTML"
+
+[[projects]]
+slug = "airflow-pokemon"
+name = "airflow-pokemon"
+description = "Just trying out airflow"
+url = "https://github.com/matthewdeanmartin/airflow-pokemon"
+repository_url = "https://github.com/matthewdeanmartin/airflow-pokemon"
+tags = []
+status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "algebra_worksheets"
+name = "algebra_worksheets"
+description = "Generates random algebra problem with answers"
+url = "https://github.com/matthewdeanmartin/algebra_worksheets"
+repository_url = "https://github.com/matthewdeanmartin/algebra_worksheets"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
 
 [[projects]]
 slug = "always_free"
@@ -64,6 +113,34 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "auto_reload"
+name = "auto_reload"
+description = "Code pattern to reload angular app when it has been upgraded remotely while being used."
+url = "https://github.com/matthewdeanmartin/auto_reload"
+repository_url = "https://github.com/matthewdeanmartin/auto_reload"
+tags = []
+status = "active"
+primary_language = "TypeScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "bagit-python-gui"
+name = "bagit-python-gui"
+description = "Tkinter gui for baggit"
+url = "https://github.com/matthewdeanmartin/bagit-python-gui"
+repository_url = "https://github.com/matthewdeanmartin/bagit-python-gui"
+tags = []
+status = "active"
+primary_language = "N/A"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "bash2gitlab"
 name = "bash2gitlab"
 description = "Compile bash to yaml pipelines to get IDE support for bash and import bash from template repos"
@@ -72,6 +149,26 @@ repository_url = "https://github.com/matthewdeanmartin/bash2gitlab"
 tags = [
     "gitlab",
     "gitlab-ci",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "bash2yaml"
+name = "bash2yaml"
+description = "Compile your bash files into common yaml build scripts. Improve testability and tooling integration."
+url = "https://bash2yaml.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/bash2yaml"
+tags = [
+    "bash",
+    "gitlab",
+    "gitlab-ci",
+    "gitlab-pipeline",
+    "yaml",
 ]
 status = "active"
 primary_language = "Python"
@@ -137,9 +234,8 @@ package_links = []
 slug = "bitrab"
 name = "bitrab"
 description = "A pipeline runner that runs Gitlab syntax pipelines without docker or admin rights. Minimal feature set."
-url = "https://github.com/matthewdeanmartin/bitrab"
+url = "https://bitrab.readthedocs.io/en/latest/"
 tags = [
-    "automation",
     "ci",
     "devops",
     "gitlab",
@@ -150,6 +246,20 @@ tags = [
 status = "active"
 repository_url = "https://github.com/matthewdeanmartin/bitrab"
 primary_language = "Python"
+
+[[projects]]
+slug = "blind_prompt_toolkit"
+name = "blind_prompt_toolkit"
+description = "A terminal toolkit optimized for blind users. Aspirations to have prompt-toolkit compatible API for drop in usage."
+url = "https://github.com/matthewdeanmartin/blind_prompt_toolkit"
+repository_url = "https://github.com/matthewdeanmartin/blind_prompt_toolkit"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
 
 [[projects]]
 slug = "blog"
@@ -192,6 +302,50 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "bluesky-finder"
+name = "bluesky-finder"
+description = "Find people to follow on bluesky."
+url = "https://github.com/matthewdeanmartin/bluesky-finder"
+repository_url = "https://github.com/matthewdeanmartin/bluesky-finder"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "book_readers"
+name = "book_readers"
+description = "HTML book readers"
+url = "https://matthewdeanmartin.github.io/book_readers/"
+repository_url = "https://github.com/matthewdeanmartin/book_readers"
+tags = [
+    "stories",
+]
+status = "active"
+primary_language = "HTML"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "bot_mail"
+name = "bot_mail"
+description = "LLM Chat client using email UI metaphors to chat with slow local LLMs"
+url = "https://github.com/matthewdeanmartin/bot_mail"
+repository_url = "https://github.com/matthewdeanmartin/bot_mail"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "break_in_to_it"
 name = "break_in_to_it"
 description = "How to get a job in IT with non-traditional qualifications"
@@ -221,7 +375,7 @@ tags = [
     "static-site",
 ]
 status = "active"
-primary_language = "Python"
+primary_language = "HTML"
 
 [projects.cms]
 suppress = false
@@ -271,6 +425,20 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "calendar2mastodon"
+name = "calendar2mastodon"
+description = "Copy your calender to mastodon by post or DM"
+url = "https://github.com/matthewdeanmartin/calendar2mastodon"
+repository_url = "https://github.com/matthewdeanmartin/calendar2mastodon"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "caniuseonlywheels"
 name = "caniuseonlywheels"
 description = "Can I use only wheels and not insecure sdist?"
@@ -282,7 +450,7 @@ tags = [
     "safety",
     "wheels",
 ]
-status = "archived"
+status = "active"
 primary_language = "Python"
 
 [projects.cms]
@@ -332,14 +500,72 @@ repository_url = "https://github.com/matthewdeanmartin/cli_tool_audit"
 primary_language = "Python"
 
 [[projects]]
+slug = "clubs"
+name = "clubs"
+description = "Code to find in person clubs in your area."
+url = "https://github.com/matthewdeanmartin/clubs"
+repository_url = "https://github.com/matthewdeanmartin/clubs"
+tags = []
+status = "active"
+primary_language = "N/A"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "cognito_service_to_service"
+name = "cognito_service_to_service"
+description = "Two java spring boot services authenticate using cognito demo code"
+url = "https://cognito-service-to-service.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/cognito_service_to_service"
+tags = [
+    "cognito",
+]
+status = "active"
+primary_language = "Java"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "comic-ocr"
+name = "comic-ocr"
+description = ""
+url = "https://github.com/matthewdeanmartin/comic-ocr"
+repository_url = "https://github.com/matthewdeanmartin/comic-ocr"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "convenient_py_devcontainer"
 name = "convenient_py_devcontainer"
 description = "Devcontainer with the terminal things I like"
 url = "https://github.com/matthewdeanmartin/convenient_py_devcontainer"
 repository_url = "https://github.com/matthewdeanmartin/convenient_py_devcontainer"
 tags = []
-status = "archived"
+status = "gone"
 primary_language = "Shell"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "dagster-pokemon"
+name = "dagster-pokemon"
+description = "Just trying out dagster"
+url = "https://github.com/matthewdeanmartin/dagster-pokemon"
+repository_url = "https://github.com/matthewdeanmartin/dagster-pokemon"
+tags = []
+status = "active"
+primary_language = "Python"
 
 [projects.cms]
 suppress = false
@@ -371,7 +597,7 @@ package_links = []
 slug = "dedlin"
 name = "dedlin"
 description = "Clone of edlin with improvements to make it into more of a DSL"
-url = "https://github.com/matthewdeanmartin/dedlin"
+url = "https://dedlin.readthedocs.io/en/latest/"
 tags = [
     "editor",
     "edlin",
@@ -399,6 +625,37 @@ tags = [
 status = "active"
 repository_url = "https://github.com/matthewdeanmartin/disemoji"
 primary_language = "Python"
+
+[[projects]]
+slug = "do_i_need_to_upgrade"
+name = "do_i_need_to_upgrade"
+description = "Check pypi if application need to upgrade at startup and, optionally, attempt in place upgrade"
+url = "https://github.com/matthewdeanmartin/do_i_need_to_upgrade"
+repository_url = "https://github.com/matthewdeanmartin/do_i_need_to_upgrade"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "dont_be_lazy"
+name = "dont_be_lazy"
+description = "Find lint that has been ignored and maybe should be reconsidered now"
+url = "https://dont-be-lazy.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/dont_be_lazy"
+tags = [
+    "linter",
+    "python",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
 
 [[projects]]
 slug = "examexam"
@@ -533,6 +790,20 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "ftplib_gui"
+name = "ftplib_gui"
+description = "GUI for ftplib from python stdlib"
+url = "https://github.com/matthewdeanmartin/ftplib_gui"
+repository_url = "https://github.com/matthewdeanmartin/ftplib_gui"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "gh_status"
 name = "gh_status"
 description = "summarize gihub activity for an llm"
@@ -544,11 +815,27 @@ tags = [
     "data-analysis",
     "github",
     "llm",
-    "machine-learning",
     "summarization",
 ]
 status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "ghost"
+name = "ghost"
+description = "Ghost in th Shell - openclaw-like bot optimized for 4gb VRAM"
+url = "https://matthewdeanmartin.github.io/ghost/#/"
+repository_url = "https://github.com/matthewdeanmartin/ghost"
+tags = [
+    "claw",
+    "granite4",
+]
+status = "active"
+primary_language = "Go"
 
 [projects.cms]
 suppress = false
@@ -607,10 +894,66 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "gohabits"
+name = "gohabits"
+description = "Terminal/TUI habit tracker with google sheets as backend"
+url = "https://github.com/matthewdeanmartin/gohabits"
+repository_url = "https://github.com/matthewdeanmartin/gohabits"
+tags = []
+status = "active"
+primary_language = "Go"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "good_bot"
+name = "good_bot"
+description = "A mastodon client for bots, in particular ChatGPT'"
+url = "https://github.com/matthewdeanmartin/good_bot"
+repository_url = "https://github.com/matthewdeanmartin/good_bot"
+tags = []
+status = "active"
+primary_language = "TypeScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "gui4aws"
+name = "gui4aws"
+description = "Tkinter gui for AWS and moto"
+url = "https://github.com/matthewdeanmartin/gui4aws"
+repository_url = "https://github.com/matthewdeanmartin/gui4aws"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "hangul"
+name = "hangul"
+description = "Hangul practice worksheet generator."
+url = "https://github.com/matthewdeanmartin/hangul"
+repository_url = "https://github.com/matthewdeanmartin/hangul"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "hermetic"
 name = "hermetic"
 description = "run a python tool with certain APIs disabled"
-url = "https://github.com/matthewdeanmartin/hermetic"
+url = "https://hermetic.readthedocs.io/en/latest/"
 repository_url = "https://github.com/matthewdeanmartin/hermetic"
 tags = [
     "cli-tool",
@@ -643,6 +986,22 @@ tags = [
 ]
 status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "insecure_tree"
+name = "insecure_tree"
+description = "Find zizmor flaws in your dependency tree"
+url = "https://insecure-tree.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/insecure_tree"
+tags = [
+    "zizmor",
+]
+status = "active"
+primary_language = "HTML"
 
 [projects.cms]
 suppress = false
@@ -691,7 +1050,7 @@ description = "Trivial text adventure game to make a basic angular app with a go
 url = "https://github.com/matthewdeanmartin/isopod_angular"
 repository_url = "https://github.com/matthewdeanmartin/isopod_angular"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "TypeScript"
 
 [projects.cms]
@@ -747,7 +1106,7 @@ description = "Trivial text adventure game to make a basic go build script"
 url = "https://github.com/matthewdeanmartin/isopod_go"
 repository_url = "https://github.com/matthewdeanmartin/isopod_go"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "Go"
 
 [projects.cms]
@@ -775,7 +1134,7 @@ description = "Trivial adventure game to learn about build scripts for Plain js 
 url = "https://github.com/matthewdeanmartin/isopod_js"
 repository_url = "https://github.com/matthewdeanmartin/isopod_js"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "JavaScript"
 
 [projects.cms]
@@ -890,6 +1249,22 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "keepachangelog-manager"
+name = "keepachangelog-manager"
+description = "Edit, Validate CHANGELOG.md files. Bump version and push GH release."
+url = "https://keepachangelog-manager.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/keepachangelog-manager"
+tags = [
+    "changelog",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "keepanauthorsfile"
 name = "keepanauthorsfile"
 description = "Keep an Author's file - parsing and generating AUTHORS files"
@@ -925,6 +1300,20 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "keynest"
+name = "keynest"
+description = "Developer keystore that is pipx installable, supports keychain, credential manager, AWS Secrets"
+url = "https://github.com/matthewdeanmartin/keynest"
+repository_url = "https://github.com/matthewdeanmartin/keynest"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "kids_kata"
 name = "kids_kata"
 description = "Some coding exercises for teach very young kids to write code"
@@ -953,7 +1342,7 @@ description = "Goal is to demo running web server code in lambdas for nearly fre
 url = "https://github.com/matthewdeanmartin/lambda_for_free"
 repository_url = "https://github.com/matthewdeanmartin/lambda_for_free"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "HCL"
 
 [projects.cms]
@@ -1051,7 +1440,7 @@ description = "Import python from markdown files."
 url = "https://github.com/matthewdeanmartin/markmodule"
 repository_url = "https://github.com/matthewdeanmartin/markmodule"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "Python"
 
 [projects.cms]
@@ -1092,6 +1481,64 @@ tags = [
 ]
 status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "mastodon_clients"
+name = "mastodon_clients"
+description = "Help you pick out a mastodon client"
+url = "https://github.com/matthewdeanmartin/mastodon_clients"
+repository_url = "https://github.com/matthewdeanmartin/mastodon_clients"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "mastodon_is_my_blog"
+name = "mastodon_is_my_blog"
+description = "Website to make mastodon into my blog engine. Local + static component."
+url = "https://matthewdeanmartin.github.io/mastodon_is_my_blog/authors/mistersql/"
+repository_url = "https://github.com/matthewdeanmartin/mastodon_is_my_blog"
+tags = [
+    "mastodon",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "mastodon_mock"
+name = "mastodon_mock"
+description = "A stateful mock (fake) mastodon server. This is for the REST API, not the federation bits. For testing clients."
+url = "https://mastodon-mock.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/mastodon_mock"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "mastomini"
+name = "mastomini"
+description = "Nonfederating mastodon server for running on esp32 in your house."
+url = "https://github.com/matthewdeanmartin/mastomini"
+repository_url = "https://github.com/matthewdeanmartin/mastomini"
+tags = []
+status = "active"
+primary_language = "Rust"
 
 [projects.cms]
 suppress = false
@@ -1139,13 +1586,48 @@ package_links = []
 slug = "matthewdeanmartin_pypi"
 name = "matthewdeanmartin_pypi"
 description = "The matthewdeanmartin package, sort of the profile page pypi can't make."
-url = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi"
+url = "https://matthewdeanmartin-pypi.readthedocs.io/en/latest/"
 repository_url = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi"
 tags = [
     "identity",
 ]
 status = "active"
-primary_language = "N/A"
+primary_language = "Python"
+
+[[projects]]
+slug = "mawkingbird"
+name = "mawkingbird"
+description = "Mawkingbird - A Mastodon, Bsky, Rss Client"
+url = "https://mawkingbird.com"
+repository_url = "https://github.com/matthewdeanmartin/mawkingbird"
+tags = [
+    "bluesky",
+    "mastodon",
+    "rss",
+    "mastodon-client",
+    "mastodon-app",
+    "fediverse-client",
+]
+status = "active"
+primary_language = "TypeScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "merit_ledger"
+name = "merit_ledger"
+description = ""
+url = "https://github.com/matthewdeanmartin/merit_ledger"
+repository_url = "https://github.com/matthewdeanmartin/merit_ledger"
+tags = []
+status = "active"
+primary_language = "Rust"
+
+[projects.cms]
+suppress = false
+package_links = []
 
 [[projects]]
 slug = "metametameta"
@@ -1159,6 +1641,62 @@ tags = [
 ]
 status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "microcontroller"
+name = "microcontroller"
+description = "microcontroller experiements"
+url = "https://github.com/matthewdeanmartin/microcontroller"
+repository_url = "https://github.com/matthewdeanmartin/microcontroller"
+tags = []
+status = "active"
+primary_language = "Rust"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "mini_games"
+name = "mini_games"
+description = "Mini games with human art, human design"
+url = "https://matthewdeanmartin.github.io/mini_games/"
+repository_url = "https://github.com/matthewdeanmartin/mini_games"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "misskey_mock"
+name = "misskey_mock"
+description = "Planned stateful mockserver for misskey"
+url = "https://github.com/matthewdeanmartin/misskey_mock"
+repository_url = "https://github.com/matthewdeanmartin/misskey_mock"
+tags = []
+status = "active"
+primary_language = "N/A"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "mistersql"
+name = "mistersql"
+description = "My Hugo miniblog for trying out webmentions, etc."
+url = "https://matthewdeanmartin.github.io/mistersql/"
+repository_url = "https://github.com/matthewdeanmartin/mistersql"
+tags = []
+status = "active"
+primary_language = "HTML"
 
 [projects.cms]
 suppress = false
@@ -1183,10 +1721,70 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "nanacoin"
+name = "nanacoin"
+description = "esp32 project for household scrip, a currrency you create and spend with roomates or family. Name and idea from SMBC comic. Not a cryptocurrency!"
+url = "https://matthewdeanmartin.github.io/nanacoin/"
+repository_url = "https://github.com/matthewdeanmartin/nanacoin"
+tags = []
+status = "active"
+primary_language = "TypeScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "oauth_emulator"
+name = "oauth_emulator"
+description = "Code patterns for oauth emulator"
+url = "https://github.com/matthewdeanmartin/oauth_emulator"
+repository_url = "https://github.com/matthewdeanmartin/oauth_emulator"
+tags = []
+status = "active"
+primary_language = "TypeScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "old_mastodon"
+name = "old_mastodon"
+description = "Browse mastodon with the old UI"
+url = "https://matthewdeanmartin.github.io/old_mastodon/"
+repository_url = "https://github.com/matthewdeanmartin/old_mastodon"
+tags = [
+    "mastodon",
+    "mastodon-app",
+    "mastodon-client",
+]
+status = "active"
+primary_language = "JavaScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "old_resume"
+name = "old_resume"
+description = "My Old Resume Site"
+url = "https://github.com/matthewdeanmartin/old_resume"
+repository_url = "https://github.com/matthewdeanmartin/old_resume"
+tags = []
+status = "active"
+primary_language = "HTML"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "openmock"
 name = "openmock"
 description = "Python Opensearch Mock for test purposes (fork of elasticmock)"
-url = "https://pypi.python.org/pypi/openmock"
+url = "https://openmock.readthedocs.io/en/latest/"
 repository_url = "https://github.com/matthewdeanmartin/openmock"
 tags = [
     "development",
@@ -1241,6 +1839,92 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "partylocal"
+name = "partylocal"
+description = "party.local website for events and home and with some briding, invite people from outside of your home"
+url = "https://matthewdeanmartin.github.io/partylocal/clubhouse/"
+repository_url = "https://github.com/matthewdeanmartin/partylocal"
+tags = []
+status = "active"
+primary_language = "TypeScript"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "pathkeeper"
+name = "pathkeeper"
+description = "Backup path on each reboot and restore after some app decides to truncate your PATH at 1024 chars."
+url = "https://pathkeeper.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/pathkeeper"
+tags = [
+    "path",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "pathkeeper-c"
+name = "pathkeeper-c"
+description = "Backup and repair your PATH environment variable"
+url = "https://github.com/matthewdeanmartin/pathkeeper-c"
+repository_url = "https://github.com/matthewdeanmartin/pathkeeper-c"
+tags = []
+status = "active"
+primary_language = "N/A"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "pathkeeper-go"
+name = "pathkeeper-go"
+description = "Backup and repair your PATH environment variable"
+url = "https://github.com/matthewdeanmartin/pathkeeper-go"
+repository_url = "https://github.com/matthewdeanmartin/pathkeeper-go"
+tags = []
+status = "active"
+primary_language = "Go"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "pathkeeper-java"
+name = "pathkeeper-java"
+description = "Protect and repair the PATH, port of the python pathkeeper app."
+url = "https://github.com/matthewdeanmartin/pathkeeper-java"
+repository_url = "https://github.com/matthewdeanmartin/pathkeeper-java"
+tags = []
+status = "active"
+primary_language = "Java"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "pathlib_gui"
+name = "pathlib_gui"
+description = "Tkinter gui for all the filesystem related things in the python standard library"
+url = "https://github.com/matthewdeanmartin/pathlib_gui"
+repository_url = "https://github.com/matthewdeanmartin/pathlib_gui"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "pdb-data-mining"
 name = "pdb-data-mining"
 description = "PDB Data Mining"
@@ -1277,6 +1961,34 @@ repository_url = "https://github.com/matthewdeanmartin/pick_three"
 tags = []
 status = "archived"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "pip_ui"
+name = "pip_ui"
+description = "Tkinter gui for pip commands to make them more discoverably"
+url = "https://pip-ui.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/pip_ui"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "platform_services"
+name = "platform_services"
+description = "Handwritten show off code with a theme of platform engineering. Reverse vibecode. Bot writes tickets, I write code."
+url = "https://github.com/matthewdeanmartin/platform_services"
+repository_url = "https://github.com/matthewdeanmartin/platform_services"
+tags = []
+status = "active"
+primary_language = "N/A"
 
 [projects.cms]
 suppress = false
@@ -1327,7 +2039,7 @@ package_links = []
 slug = "pydoc_fork"
 name = "pydoc_fork"
 description = "Run pydoc on a build server to generate API docs"
-url = "https://matthewdeanmartin.github.io/pydoc_fork/docs_pydoc_fork/pydoc_fork.html"
+url = "https://matthewdeanmartin.github.io/pydoc_fork/pydoc_fork.commands.html"
 repository_url = "https://github.com/matthewdeanmartin/pydoc_fork"
 tags = [
     "docstrings",
@@ -1335,7 +2047,7 @@ tags = [
     "python",
 ]
 status = "active"
-primary_language = "Python"
+primary_language = "HTML"
 
 [projects.cms]
 suppress = false
@@ -1377,6 +2089,24 @@ tags = [
 ]
 status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "python_for_the_win"
+name = "python_for_the_win"
+description = "Python installer for Windows that doesn't require an enterprise IT department or attempt to integrate with one"
+url = "https://python-for-the-win.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/python_for_the_win"
+tags = [
+    "python",
+    "python-for-windows",
+    "pftw",
+]
+status = "active"
+primary_language = "Go"
 
 [projects.cms]
 suppress = false
@@ -1425,7 +2155,7 @@ description = "Unofficial AWS Glue Ray.io packaging tool. Pure python or cross p
 url = "https://github.com/matthewdeanmartin/raypack"
 repository_url = "https://github.com/matthewdeanmartin/raypack"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "Python"
 
 [projects.cms]
@@ -1447,7 +2177,7 @@ tags = [
     "python",
 ]
 status = "active"
-primary_language = "Python"
+primary_language = "HTML"
 
 [projects.cms]
 suppress = false
@@ -1476,6 +2206,38 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "rmarc"
+name = "rmarc"
+description = "Port of pymarc to rust with API compatibility."
+url = "https://github.com/matthewdeanmartin/rmarc"
+repository_url = "https://github.com/matthewdeanmartin/rmarc"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "safari_writer"
+name = "safari_writer"
+description = "Safari Writer"
+url = "https://safari-writer.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/safari_writer"
+tags = [
+    "retro-editor",
+    "text-editor",
+    "atariwriter",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "safe_run"
 name = "safe_run"
 description = "Generate docker syntax to run a pypi package safely"
@@ -1490,8 +2252,22 @@ tags = [
     "python",
     "safety",
 ]
-status = "active"
+status = "gone"
 primary_language = "HTML"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "safe_whale"
+name = "safe_whale"
+description = "Safely run python apps. Like pipx but backed by docker."
+url = "https://github.com/matthewdeanmartin/safe_whale"
+repository_url = "https://github.com/matthewdeanmartin/safe_whale"
+tags = []
+status = "active"
+primary_language = "Python"
 
 [projects.cms]
 suppress = false
@@ -1518,13 +2294,12 @@ package_links = []
 slug = "smbc_scraper"
 name = "smbc_scraper"
 description = "Collect raw data from smbc comics for noble causes, such as machine learning."
-url = "https://github.com/matthewdeanmartin/smbc_scraper"
+url = "https://smbc-scraper.readthedocs.io/en/latest/"
 repository_url = "https://github.com/matthewdeanmartin/smbc_scraper"
 tags = [
     "comics",
     "data",
     "data-collection",
-    "machine-learning",
     "python",
     "web-scraping",
 ]
@@ -1569,6 +2344,37 @@ tags = [
     "performance-monitoring",
     "python",
     "sparkline",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "suburbandestiny"
+name = "suburbandestiny"
+description = "Reviving my old blog from archive.org remnants."
+url = "https://matthewdeanmartin.github.io/suburbandestiny/"
+repository_url = "https://github.com/matthewdeanmartin/suburbandestiny"
+tags = []
+status = "active"
+primary_language = "HTML"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "sumsmaster"
+name = "sumsmaster"
+description = "Core"
+url = "https://github.com/matthewdeanmartin/sumsmaster"
+repository_url = "https://github.com/matthewdeanmartin/sumsmaster"
+tags = [
+    "core",
+    "math-practice",
 ]
 status = "active"
 primary_language = "Python"
@@ -1639,13 +2445,41 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "tech_youtubers"
+name = "tech_youtubers"
+description = "Tech Youtubers on Mastodon"
+url = "https://github.com/matthewdeanmartin/tech_youtubers"
+repository_url = "https://github.com/matthewdeanmartin/tech_youtubers"
+tags = []
+status = "active"
+primary_language = "HTML"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "termcolor"
 name = "termcolor"
 description = "Fork of termcolor, a two function library for printing colored text to your terminal"
 url = "https://github.com/matthewdeanmartin/termcolor"
 repository_url = "https://github.com/matthewdeanmartin/termcolor"
 tags = []
-status = "archived"
+status = "active"
+primary_language = "HTML"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "the_changelog_ecosystem"
+name = "the_changelog_ecosystem"
+description = "All the changelog tools and adjancent tooling."
+url = "https://matthewdeanmartin.github.io/the_changelog_ecosystem/"
+repository_url = "https://github.com/matthewdeanmartin/the_changelog_ecosystem"
+tags = []
+status = "active"
 primary_language = "Python"
 
 [projects.cms]
@@ -1673,7 +2507,7 @@ description = "Minimalist Social Media Experiment...on Github...alternative to T
 url = "https://github.com/matthewdeanmartin/thinks"
 repository_url = "https://github.com/matthewdeanmartin/thinks"
 tags = []
-status = "archived"
+status = "active"
 primary_language = "HTML"
 
 [projects.cms]
@@ -1761,6 +2595,20 @@ suppress = false
 package_links = []
 
 [[projects]]
+slug = "tuochat"
+name = "tuochat"
+description = "AI coding that is just short of agentic. AI coding for cowards. Aspires to be accessible, too"
+url = "https://tuochat.readthedocs.io/en/latest/"
+repository_url = "https://github.com/matthewdeanmartin/tuochat"
+tags = []
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
 slug = "uipath"
 name = "uipath"
 description = "UI Path Examples"
@@ -1778,7 +2626,7 @@ package_links = []
 slug = "untruncate_json"
 name = "untruncate_json"
 description = "Python library to repair truncated json. Translated directly from the typescript original version"
-url = "https://github.com/matthewdeanmartin/untruncate_json"
+url = "https://matthewdeanmartin.github.io/untruncate_json/"
 repository_url = "https://github.com/matthewdeanmartin/untruncate_json"
 tags = [
     "data-processing",
@@ -1789,6 +2637,20 @@ tags = [
     "typescript",
     "truncated-json",
 ]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "urllib_gui"
+name = "urllib_gui"
+description = "A gui for urllib. Something between curl and postman and a browser. Almost all stdlib"
+url = "https://github.com/matthewdeanmartin/urllib_gui"
+repository_url = "https://github.com/matthewdeanmartin/urllib_gui"
+tags = []
 status = "active"
 primary_language = "Python"
 
@@ -1873,7 +2735,7 @@ tags = [
     "summarization",
 ]
 status = "active"
-primary_language = "N/A"
+primary_language = "Python"
 
 [projects.cms]
 suppress = false
@@ -1883,7 +2745,7 @@ package_links = []
 slug = "whats_that_code"
 name = "whats_that_code"
 description = "detect programming language of source in pure python from an ensemble of classifiers"
-url = "https://github.com/matthewdeanmartin/whats_that_code"
+url = "https://whats-that-code.readthedocs.io/en/latest/"
 repository_url = "https://github.com/matthewdeanmartin/whats_that_code"
 tags = [
     "data-science",
@@ -1893,6 +2755,22 @@ tags = [
     "python",
     "source-code-analysis",
     "programming-language-detection",
+]
+status = "active"
+primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "where_is_tkinter"
+name = "where_is_tkinter"
+description = "Help desk for when tkinter is missing."
+url = "https://matthewdeanmartin.github.io/where_is_tkinter/"
+repository_url = "https://github.com/matthewdeanmartin/where_is_tkinter"
+tags = [
+    "tkinter",
 ]
 status = "active"
 primary_language = "Python"
@@ -1943,6 +2821,20 @@ tags = [
 ]
 status = "active"
 primary_language = "Python"
+
+[projects.cms]
+suppress = false
+package_links = []
+
+[[projects]]
+slug = "youtuberfinder"
+name = "youtuberfinder"
+description = "Help people find their favorite YouTubers on Mastodon"
+url = "https://github.com/matthewdeanmartin/youtuberfinder"
+repository_url = "https://github.com/matthewdeanmartin/youtuberfinder"
+tags = []
+status = "active"
+primary_language = "HTML"
 
 [projects.cms]
 suppress = false

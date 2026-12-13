@@ -15,10 +15,10 @@
                             {% if skill.page_slug %}
                                 <a href="skills/{{ skill.page_slug }}.html"
                                    style="text-decoration: none; border-bottom: 1px dotted #666; color: #000;">
-                                    {{ skill.name }}
+                                    {{ skill.full_name or skill.name }}
                                 </a>
                             {% else %}
-                                {{ skill.name }}
+                                {{ skill.full_name or skill.name }}
                             {% endif %}
 
                             {% if skill.level %} <span class="meta">({{ skill.level }})</span>{% endif %}
@@ -34,6 +34,21 @@
 {% block body %}
     {% if config.modes.current == "job_hunting" %}
         <section>
+            {% if config.internal_job_search %}
+                <p><strong>{{ identity.content.internal_search_intro }}</strong></p>
+            {% else %}
+                <p>{{ identity.content.job_hunting_intro }}</p>
+            {% endif %}
+            {% if mode.code_samples %}
+                <h2>Handwritten code samples</h2>
+                <ul>
+                    {% for sample in mode.code_samples %}
+                        <li><a href="{{ sample.url }}">{{ sample.label }}</a> — {{ sample.description }}</li>
+                    {% endfor %}
+                </ul>
+            {% endif %}
+        </section>
+        <section>
             <h2>Resumes</h2>
             <ul>
                 {% for r in resumes %}
@@ -44,6 +59,7 @@
                 {% endfor %}
             </ul>
         </section>
+        {% if not config.internal_job_search %}
         <section>
             <h2>Work Experience</h2>
 
@@ -89,6 +105,7 @@
             {% endfor %}
 
         </section>
+        {% endif %}
     {% endif %}
 
 
@@ -99,7 +116,7 @@
     {# --- PROJECT SECTION --- #}
     {% if config.modes.current == "job_hunting" or config.modes.current == "project_promotion" %}
         <section>
-            <h2>Selected Projects</h2>
+            <h2>{{ mode.projects_heading or "Selected Projects" }}</h2>
             {% if featured_projects %}
                 <table>
                     <thead>
@@ -113,7 +130,7 @@
                     {% for project in featured_projects %}
                         <tr>
                             <td>
-                                <strong><a href="{{ project.url }}">{{ project.name }}</a></strong>
+                                <strong><a href="{{ project.repository_url or project.url }}">{{ project.name }}</a></strong>
                                 <div class="tags">
                                     {{ project.tags|join(", ") }}
                                 </div>
@@ -169,4 +186,11 @@
         {{ section_skills() }}
     {% endif %}
 
+    <section>
+        <h2>How To Evaluate this Portfolio</h2>
+        <ul>
+            <li>LLM generated code? This shows how I ship code on a team where I'm not necessarily the developer for all the code. Evaluate based on my demo, screen shots and user count. This was problem for evaluators since forever. Shipping code is a team sport.</li>
+            <li>Handwritten code? See <a href="https://github.com/matthewdeanmartin/interview_challenges">Interview Challenges</a>, which is always going to be handwritten.</li>
+        </ul>
+    </section>
 {% endblock %}

@@ -3,15 +3,33 @@ theme = "professional"
 
 [mode]
 # Options: "job_hunting", "project_promotion", "self_promotion"
-current = "project_promotion"
-# current = "job_hunting"
+current = "job_hunting"
+# current = "project_promotion"
 # current = "self_promotion"
 
 [mode.job_hunting]
+projects_heading = "AI Projects"
+# Public wording only. This does not restrict who can see the page.
+internal_job_search = true
 enable_projects = true
 project_visibility = "curated"
-resume_url = "https://matthewdeanmartin.github.io/matthewdeanmartin"
+resume_url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_generic_techie.pdf"
 hide_archived = true
+
+[[mode.job_hunting.code_samples]]
+label = "Dedlin"
+url = "https://github.com/matthewdeanmartin/dedlin/tree/last_code_before_ai"
+description = "A Python line editor with its own command parser and tests."
+
+[[mode.job_hunting.code_samples]]
+label = "jiggle_version"
+url = "https://github.com/matthewdeanmartin/jiggle_version/tree/last_code_before_ai"
+description = "A release tool that finds inconsistent package versions across files."
+
+[[mode.job_hunting.code_samples]]
+label = "Toki Pona parser"
+url = "https://github.com/matthewdeanmartin/tokipona.parser/tree/last_code_before_ai"
+description = "A C# grammar parser that breaks sentences into phrases."
 
 [mode.project_promotion]
 enable_projects = true

@@ -71,3 +71,22 @@ def test_pypi_stats_fetcher_parses_keywords_and_repo(
 
     assert details["github_repo"] == "example/demo"
     assert details["tags"] == ["tag1", "tag2"]
+
+
+def test_pypi_normalizes_existing_alias(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import tomllib
+    from types import SimpleNamespace
+
+    from github_is_my_cms.data_sources import DataUpdater
+
+    (tmp_path / "data").mkdir()
+    updater = DataUpdater(tmp_path)
+    monkeypatch.setattr(updater, "config", SimpleNamespace(identity=SimpleNamespace(pypi_username="test")))
+    updater.pypi_file.write_text(
+        '[[packages]]\npackage_name = "demo_name"\ndownloads_monthly = 12\n', encoding="utf-8"
+    )
+    monkeypatch.setattr(updater.pypi_discovery, "fetch_user_packages", lambda user: ["demo-name"])
+    monkeypatch.setattr(updater.pypi_details, "fetch_details", lambda name: {"version": "2"})
+    updater.update_pypi_data()
+    packages = tomllib.loads(updater.pypi_file.read_text(encoding="utf-8"))["packages"]
+    assert packages == [{"package_name": "demo-name", "version": "2", "tags": []}]

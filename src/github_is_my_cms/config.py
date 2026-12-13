@@ -26,11 +26,10 @@ def assign_groups(
     projects = projects_data
 
     languages = [
-        project.get("primary_langauge").lower()
+        project.get("primary_language").lower()
         for project in projects
-        if project.get("primary_langauge")
+        if project.get("primary_language")
     ]
-    print(languages)
     # 1) Global tag frequency
     tag_counts = Counter()
     for p in projects:
@@ -136,12 +135,18 @@ class ConfigLoader:
         # Manually curated projects
         projects_data = self._load_toml_file(self.data_dir / "projects.toml")
         projects_list = projects_data.get("projects", [])
+        projects_list = [
+            p for p in projects_list
+            if p.get("status") != "gone" and not p.get("cms", {}).get("suppress")
+        ]
         assign_groups(projects_list)
 
         # 4. Load PyPI Metadata (pypi_projects.toml)
         # Automated data from weekly workflow
         pypi_data = self._load_toml_file(self.data_dir / "pypi_projects.toml")
         pypi_list = pypi_data.get("packages", [])
+        for package in pypi_list:
+            package.pop("downloads_monthly", None)
 
         # 4b. Load Work Experience
         experience_data = self._load_toml_file(self.data_dir / "work_experience.toml")

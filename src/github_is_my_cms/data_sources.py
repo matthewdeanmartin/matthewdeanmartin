@@ -5,11 +5,13 @@ Handles fetching external data from PyPI and GitHub APIs to update local TOML ca
 
 import json
 import logging
+import re
 import shutil
 import subprocess
 import tomllib
 import urllib.error
 import urllib.request
+import xmlrpc.client
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set
@@ -49,13 +51,13 @@ class GitHubFetcher(BaseFetcher):
     def __init__(self, cache_dir: Path):
         super().__init__(cache_dir, "github_repos.json")
 
-    def fetch_repos(self) -> List[Dict[str, Any]]:
+    def fetch_repos(self, owner: Optional[str] = None) -> List[Dict[str, Any]]:
         """
         Returns a list of public repositories.
         Uses cached data if fresh; otherwise calls 'gh repo list'.
         """
         # 1. Check Cache
-        if self._is_cache_valid():
+        if self._is_cache_valid() and not owner:
             logger.info("GitHub: Using cached repository data.")
             try:
                 return json.loads(self.cache_file.read_text(encoding="utf-8"))
@@ -74,6 +76,7 @@ class GitHubFetcher(BaseFetcher):
             "gh",
             "repo",
             "list",
+            *([owner] if owner else []),
             "--public",  # Exclude private repos
             "--source",  # Exclude forks (optional, usually preferred for profiles)
             "--limit",
@@ -83,7 +86,7 @@ class GitHubFetcher(BaseFetcher):
         ]
 
         try:
-            result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+            result = subprocess.run(cmd, capture_output=True, encoding="utf-8", check=True)
             data = json.loads(result.stdout)
 
             # 3. Update Cache
@@ -119,7 +122,7 @@ class PyPIDiscoveryFetcher(BaseFetcher):
         if self._is_cache_valid():
             try:
                 data = json.loads(self.cache_file.read_text(encoding="utf-8"))
-                if data.get("user") == username:
+                if data.get("user") == username and data.get("packages"):
                     logger.info(
                         f"PyPI: Using cached package list for user '{username}'."
                     )
@@ -155,6 +158,13 @@ class PyPIDiscoveryFetcher(BaseFetcher):
                 package_names = sorted(
                     list(set(s.get_text(strip=True) for s in snippets))
                 )
+
+            # PyPI may serve a challenge page with HTTP 200 instead of a list.
+            if not package_names:
+                with xmlrpc.client.ServerProxy("https://pypi.org/pypi") as api:
+                    package_names = sorted({name for _, name in api.user_packages(username)})
+                if not package_names:
+                    return []
 
             # 3. Save Cache
             cache_payload = {
@@ -331,21 +341,13 @@ class DataUpdater:
         project_map = {p["slug"]: p for p in existing_projects}
 
         # 2. Fetch Fresh Data
-        gh_repos = self.gh_fetcher.fetch_repos()
+        gh_repos = self.gh_fetcher.fetch_repos(target_user)
         if not gh_repos:
-            logger.warning("No repositories found or fetch failed.")
-            return
+            raise RuntimeError("No public GitHub sources returned. Check gh authentication.")
 
         active_slugs = set()
 
         for repo in gh_repos:
-            # If a target user is set in config, strict filter, otherwise accept all found by 'gh'
-            # (assuming 'gh' is authenticated as the user)
-            # repo_owner = repo['name'].split('/')[0] if '/' in repo['name'] else ''
-            # Note: gh repo list usually returns 'owner/repo' in name field?
-            # Actually, standard json output name is just 'repo'. owner is separate.
-            # Let's trust the current 'gh repo list' context.
-
             slug = repo["name"]
             active_slugs.add(slug)
 
@@ -400,17 +402,17 @@ class DataUpdater:
                 }
                 project_map[slug] = entry
 
-            # Mark missing as gone
-            for slug, entry in project_map.items():
-                if slug not in active_slugs:
-                    if "github.com" in str(entry.get("repository_url", "")):
-                        entry["status"] = "gone"
+        # Mark missing as gone
+        for slug, entry in project_map.items():
+            if slug not in active_slugs:
+                if "github.com" in str(entry.get("repository_url", "")):
+                    entry["status"] = "gone"
 
-            sorted_projects = sorted(project_map.values(), key=lambda x: x["slug"])
-            with open(self.projects_file, "wb") as f:
-                tomli_w.dump({"projects": sorted_projects}, f)
+        sorted_projects = sorted(project_map.values(), key=lambda x: x["slug"])
+        with open(self.projects_file, "wb") as f:
+            tomli_w.dump({"projects": sorted_projects}, f)
 
-            logger.info(f"Synced {len(sorted_projects)} projects.")
+        logger.info(f"Synced {len(sorted_projects)} projects.")
 
     def update_pypi_data(self):
         """
@@ -426,8 +428,11 @@ class DataUpdater:
             existing_packages = []
 
         # Map: package_name -> dict
+        def package_key(name: str) -> str:
+            return re.sub(r"[-_.]+", "-", name).lower()
+
         pkg_map = {
-            p["package_name"]: p for p in existing_packages if "package_name" in p
+            package_key(p["package_name"]): p for p in existing_packages if "package_name" in p
         }
 
         # 2. Discovery Phase
@@ -437,12 +442,16 @@ class DataUpdater:
             logger.info(f"Discovering packages for PyPI user: {pypi_user}")
             discovered_names = self.pypi_discovery.fetch_user_packages(pypi_user)
 
+            if not discovered_names:
+                raise RuntimeError("Empty PyPI discovery. Existing packages left untouched.")
             for name in discovered_names:
-                if name not in pkg_map:
+                key = package_key(name)
+                if key in pkg_map:
+                    pkg_map[key]["package_name"] = name
+                else:
                     # Initialize new entry
-                    pkg_map[name] = {
+                    pkg_map[key] = {
                         "package_name": name,
-                        "downloads_monthly": 0,  # Placeholder
                     }
         else:
             logger.info(
@@ -453,21 +462,14 @@ class DataUpdater:
         updated_list = []
         logger.info(f"Updating details for {len(pkg_map)} packages...")
 
-        for name, pkg_data in pkg_map.items():
+        for pkg_data in pkg_map.values():
+            name = pkg_data["package_name"]
             logger.debug(f"Fetching details for {name}...")
             details = self.pypi_details.fetch_details(name)
             if details:
-                # Merge logic: Remote details overwrite cached details,
-                # but manual overrides in TOML (if any existed and we cared)
-                # usually require logic. Here we assume PyPI is truth for metadata.
-
-                # Preserve existing fields that PyPI fetcher doesn't return (like manual downloads override)
-                downloads = pkg_data.get("downloads_monthly", 0)
-
                 pkg_data.update(details)
-
-                # Restore/Keep downloads if not fetched (fetching downloads requires bigquery/pypistats)
-                pkg_data["downloads_monthly"] = downloads
+            # No verified download source. Discard legacy placeholders and estimates.
+            pkg_data.pop("downloads_monthly", None)
 
             # Ensure 'tags' exists even if fetch failed
             if "tags" not in pkg_data:
