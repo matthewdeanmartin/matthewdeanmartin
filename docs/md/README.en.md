@@ -11,18 +11,20 @@ Python, AWS, DevOps and release engineering
 
 ## Resumes
 
-📄 [Complete](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_complete.pdf)<br>
-📄 [DevOps Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.pdf)<br>
-📄 [AWS Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_aws_cloud_engineer.pdf)<br>
-📄 [Platform Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_platform_engineer.pdf)<br>
-📄 [Site Reliability Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_site_reliability_engineer.pdf)<br>
-📄 [Python Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_python_developer.pdf)<br>
-📄 [TypeScript Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_typescript_developer.pdf)<br>
-📄 [Data Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_data_developer.pdf)<br>
-📄 [DBA](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_dba.pdf)<br>
-📄 [Tech Lead](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_tech_lead.pdf)<br>
-📄 [AI Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_ai_engineer.pdf)<br>
-📄 [TypeScript, Python Developer and Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_generic_techie.pdf)<br>
+Select a title for PDF or 📝 for Word (DOCX).
+
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_complete.docx "Download Complete as Word (DOCX)") [Complete](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_complete.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.docx "Download DevOps Engineer as Word (DOCX)") [DevOps Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_aws_cloud_engineer.docx "Download AWS Cloud Engineer as Word (DOCX)") [AWS Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_aws_cloud_engineer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_platform_engineer.docx "Download Platform Engineer as Word (DOCX)") [Platform Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_platform_engineer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_site_reliability_engineer.docx "Download Site Reliability Engineer as Word (DOCX)") [Site Reliability Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_site_reliability_engineer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_python_developer.docx "Download Python Developer as Word (DOCX)") [Python Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_python_developer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_typescript_developer.docx "Download TypeScript Developer as Word (DOCX)") [TypeScript Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_typescript_developer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_data_developer.docx "Download Data Developer as Word (DOCX)") [Data Developer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_data_developer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_dba.docx "Download DBA as Word (DOCX)") [DBA](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_dba.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_tech_lead.docx "Download Tech Lead as Word (DOCX)") [Tech Lead](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_tech_lead.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_ai_engineer.docx "Download AI Engineer as Word (DOCX)") [AI Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_ai_engineer.pdf)<br>
+[📝](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_generic_techie.docx "Download TypeScript, Python Developer and Cloud Engineer as Word (DOCX)") [TypeScript, Python Developer and Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_generic_techie.pdf)<br>
 
 ## AI Projects
 

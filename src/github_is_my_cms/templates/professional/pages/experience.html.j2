@@ -4,10 +4,11 @@
 
     <section>
         <h2>Resumes</h2>
+        <p>Select a title for PDF or 📝 for Word (DOCX).</p>
         <ul>
             {% for r in resumes %}
                 {% if r.status == "active" %}
-                    <li><strong><a href="{{ r.url }}">{{ r.label }}</a></strong>{% if r.description %} —
+                    <li>{% if r.docx_url %}<a href="{{ r.docx_url }}" aria-label="Download {{ r.label }} as Word (DOCX)" title="Download Word (DOCX)">📝</a> {% endif %}<strong><a href="{{ r.url }}">{{ r.label }}</a></strong>{% if r.description %} —
                         {{ r.description }}{% endif %}</li>
                 {% endif %}
             {% endfor %}

@@ -23,8 +23,10 @@
 {% macro section_resumes() %}
 ## Resumes
 
+Select a title for PDF or 📝 for Word (DOCX).
+
 {% for r in resumes if r.status == "active" %}
-{{ r.icon or "📄" }} [{{ r.label }}]({{ r.url }}){% if r.description %} {{ r.description }}{% endif %}<br>
+{% if r.docx_url %}[📝]({{ r.docx_url }} "Download {{ r.label }} as Word (DOCX)"){% else %}{{ r.icon or "📄" }}{% endif %} [{{ r.label }}]({{ r.url }}){% if r.description %} {{ r.description }}{% endif %}<br>
 {% endfor %}
 {% endmacro %}
 

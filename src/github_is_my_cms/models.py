@@ -426,3 +426,11 @@ class ResumeArtifact(BaseModel):
     valid_until: Optional[str] = None  # optional
     description: Optional[str] = None
     icon: Optional[str] = "📄"
+
+    @property
+    def docx_url(self) -> str | None:
+        """Public resume cuts ship as matching PDF and Word files."""
+        url = str(self.url)
+        if url.startswith("https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/") and url.endswith(".pdf"):
+            return url.removesuffix(".pdf") + ".docx"
+        return None

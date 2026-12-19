@@ -130,6 +130,12 @@ def test_professional_profile_modes() -> None:
                 for repo in ("bash2gitlab", "bitrab", "c7n_make"):
                     assert f"github.com/matthewdeanmartin/{repo}" not in rendered
                 assert rendered.count(".pdf") == 12
+                assert rendered.count(".docx") == 12
+                for resume in config.resumes:
+                    if resume.status == "active":
+                        assert resume.docx_url and resume.docx_url in rendered
+                        assert (Path(__file__).resolve().parents[2] / "docs/resumes" /
+                                resume.docx_url.split("/")[-1]).is_file()
                 assert rendered.count("Matthew_Martin_complete.pdf") == 1
                 assert "capital_one" not in rendered
                 assert "Novelty Resume" not in rendered
