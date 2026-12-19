@@ -11,6 +11,7 @@ Python, AWS, DevOps and release engineering
 
 ## Resumes
 
+📄 [Complete](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_complete.pdf)<br>
 📄 [DevOps Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.pdf)<br>
 📄 [AWS Cloud Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_aws_cloud_engineer.pdf)<br>
 📄 [Platform Engineer](https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_platform_engineer.pdf)<br>

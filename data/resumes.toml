@@ -1,4 +1,13 @@
 [[resumes]]
+id = "complete"
+label = "Complete"
+url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_complete.pdf"
+format = "pdf"
+audience = "general"
+status = "active"
+valid_from = "2026-12"
+
+[[resumes]]
 id = "devops-engineer"
 label = "DevOps Engineer"
 url = "https://matthewdeanmartin.github.io/matthewdeanmartin/resumes/Matthew_Martin_devops_engineer.pdf"

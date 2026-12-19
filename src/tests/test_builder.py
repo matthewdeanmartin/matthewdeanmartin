@@ -129,6 +129,7 @@ def test_professional_profile_modes() -> None:
                     assert f"github.com/matthewdeanmartin/{repo}" in rendered
                 for repo in ("bash2gitlab", "bitrab", "c7n_make"):
                     assert f"github.com/matthewdeanmartin/{repo}" not in rendered
-                assert rendered.count(".pdf") == 11
+                assert rendered.count(".pdf") == 12
+                assert rendered.count("Matthew_Martin_complete.pdf") == 1
                 assert "capital_one" not in rendered
                 assert "Novelty Resume" not in rendered
