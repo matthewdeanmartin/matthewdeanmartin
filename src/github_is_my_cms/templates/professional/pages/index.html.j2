@@ -140,6 +140,9 @@
                                 {{ project.description }}
                                 {% if project.repository_url %}
                                     <div class="meta" style="margin-top:4px;">
+                                        {% if project.url and project.url != project.repository_url %}
+                                        <a href="{{ project.url }}">Website &rarr;</a>
+                                        {% endif %}
                                         <a href="{{ project.repository_url }}">Source Code &rarr;</a>
                                     </div>
                                 {% endif %}

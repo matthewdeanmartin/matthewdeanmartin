@@ -41,6 +41,9 @@ Select a title for PDF or 📝 for Word (DOCX).
 {% for project in featured_projects %}
 * **[{{ project.name }}]({{ project.repository_url or project.url }})**
   <br>{{ project.description }}
+{% if project.url and project.repository_url and project.url != project.repository_url %}
+  <br>[Website]({{ project.url }})
+{% endif %}
 {% if project.tags %}
   <br>_{{ project.tags | join(", ") }}_
 {% endif %}

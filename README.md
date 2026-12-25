@@ -32,12 +32,15 @@ Select a title for PDF or 📝 for Word (DOCX).
 
 * **[ghost](https://github.com/matthewdeanmartin/ghost)**
   <br>Ghost in th Shell - openclaw-like bot optimized for 4gb VRAM
+  <br>[Website](https://matthewdeanmartin.github.io/ghost/#/)
   <br>_claw, granite4_
 * **[ai_shell](https://github.com/matthewdeanmartin/ai_shell)**
   <br>OpenAI-centric shell for giving safe, chat-optimized, filesystem access to an Assistant as a "tool"
+  <br>[Website](https://matthewdeanmartin.github.io/ai_shell/ai_shell.html)
   <br>_ai-shell, llm-sandbox_
 * **[paipi](https://github.com/matthewdeanmartin/paipi)**
   <br>Pypi search, except the backend is an LLM's pixelated memory of Pypi.
+  <br>[Website](https://matthewdeanmartin.github.io/paipi/)
   <br>_code-generation, llm-search, pypi, python-packaging_
 
 
